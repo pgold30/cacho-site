@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>CACHO · El consultor inteligente de MATERIABIZ</title>
-<meta name="description" content="CACHO contesta con el material de tu curso y te muestra de qué texto sacó la respuesta.">
+<meta name="description" content="CACHO contesta con el material de los cursos de MATERIABIZ y los números de tu empresa, y te muestra en qué se apoyó.">
 <meta property="og:title" content="CACHO · El consultor inteligente de MATERIABIZ">
-<meta property="og:description" content="Contesta con el material de tu curso y te muestra de qué texto sacó la respuesta.">
+<meta property="og:description" content="Contesta con el material de los cursos y los números de tu empresa, y te muestra en qué se apoyó.">
 <meta property="og:image" content="https://pgold30.github.io/cacho-site/mark.png">
 <meta property="og:locale" content="es_AR">
 <meta name="referrer" content="no-referrer">
@@ -118,7 +118,7 @@ details.card>summary{font:700 16px var(--head);color:var(--ink)}
 .sample .note{border-top:1px solid var(--line);margin:16px 0 0;padding-top:14px}
 .bars{display:grid;grid-template-columns:auto 1fr auto;gap:12px 16px;align-items:center;margin:0;font-size:14.5px}
 .bars dt{font-weight:600}.bars dd{margin:0}
-.bars i{display:block;height:8px;border-radius:4px;background:linear-gradient(var(--blue),var(--blue)) 0/var(--v) 100% no-repeat #e8edf3}
+.bars i.low{background-image:linear-gradient(var(--red),var(--red))!important}.bars i{display:block;height:8px;border-radius:4px;background:linear-gradient(var(--blue),var(--blue)) 0/var(--v) 100% no-repeat #e8edf3}
 .opts{margin:0 0 4px;padding:0;list-style:none}
 .opts li{border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin-bottom:8px;font-size:14.5px}
 .opts li.ok{border-color:#9bd0ae;background:#e8f6ed;font-weight:600}
@@ -146,14 +146,31 @@ details.card>summary{font:700 16px var(--head);color:var(--ink)}
 <main>
 <div class="wrap hero">
 <div><h1>Antes de decidir en tu empresa, preguntale a CACHO.</h1>
-<p class="lead">CACHO contesta con el material de los cursos de MATERIABIZ y te muestra de qué texto sacó la respuesta. Cuando el material no alcanza, te lo dice.</p>
+<p class="lead">CACHO contesta con el material de los cursos de MATERIABIZ y con los números de tu empresa. Te muestra en qué se apoyó y, si le falta un dato, te lo pide.</p>
 <a class="btn primary" href="#formas">Ver qué hace</a></div>
-<div class="sample"><header>¿Cuánto puedo gastar para conseguir un cliente? <span class="chip">Ejemplo</span></header><div class="in">
-<p>Como referencia, hasta un tercio de lo que ese cliente te deja mientras dura, y que lo recuperes en menos de un año. <span class="chip blue">1</span></p>
-<p><b>Te falta un dato:</b> cuánto tiempo se queda un cliente. Sin eso, el tope es una estimación.</p>
-<blockquote><b>Economía unitaria</b><br>«…se busca que el LTV sea al menos tres veces el CAC…»</blockquote></div></div>
+<div class="sample"><header>¿Me conviene sacar un préstamo para pagar el aguinaldo? <span class="chip">Ejemplo</span></header><div class="in">
+<p>Todavía no. Según tus números, pagás el aguinaldo en la semana 3 y te quedan $400.000. Llegás, pero justo.</p>
+<p>Si cobrás 10% menos, ahí te falta plata. Antes de endeudarte, probá cobrar antes y pagarles más tarde a los proveedores. <span class="chip blue">1</span></p>
+<p><b>Te falta un dato:</b> cuánto cobraste de verdad la última semana.</p>
+<blockquote><b>1. Del curso: Caja y capital de trabajo</b><br>«El ciclo […] suma los días de inventario y los días de cobro y resta los días de pago a proveedores.»</blockquote></div></div>
 </div>
 <section class="band soft" id="formas"><div class="wrap">
+<div class="show"><div><h2>Enterate hoy si en tres semanas te falta plata</h2>
+<p>Cargás cuánto tenés, cuánto cobrás y qué pagos grandes vienen. CACHO te arma las próximas ocho semanas y te muestra qué pasa si cobrás menos o si te pagan tarde.</p>
+<p>También compara hasta doce productos: cuál te deja más y cuál vendés por debajo del costo. Podés subir tus ventas en Excel o lo que exporta tu sistema de facturación.</p>
+<p>Las cuentas las hace el sistema, no la IA.</p></div>
+<div class="sample"><header>La caja de una panadería inventada <span class="chip">Ejemplo</span></header><div class="in">
+<dl class="bars"><dt>Semana 1</dt><dd><i style="--v:86%"></i></dd><dd>$3.000.000</dd><dt>Semana 2</dt><dd><i style="--v:100%"></i></dd><dd>$3.500.000</dd><dt>Semana 3</dt><dd><i class="low" style="--v:11%"></i></dd><dd><b>$400.000</b></dd><dt>Semana 4</dt><dd><i style="--v:26%"></i></dd><dd>$900.000</dd></dl>
+<p class="note"><b>Para mirar hoy:</b> si cobra 10% menos, se queda sin plata en la semana 3, la del aguinaldo.</p></div></div></div>
+
+<div class="show flip"><div><h2>Decidiste algo. CACHO te pregunta cómo te fue</h2>
+<p>Anotás el paso, el número que vas a mirar y la fecha. Ese día te pregunta. Lo que contestás queda guardado y lo tiene en cuenta la próxima vez que te aconseja.</p>
+<p>Hoy lo hace dentro de CACHO, y podés agendar la fecha en tu calendario. Por WhatsApp todavía es una simulación.</p></div>
+<div class="sample"><header>Así sería por WhatsApp <span class="chip amber">Simulación</span></header><div class="in"><ul class="talk">
+<li><b>CACHO</b>Hoy tocaba revisar esto: «Subir el precio de los sándwiches de miga a $18.000 la docena». ¿Lo hiciste?</li>
+<li class="me"><b>Vos</b>Sí. Vendí 39 docenas, antes 42.</li>
+<li><b>CACHO</b>Vendiste un poco menos, pero ahora cada docena te deja $2.400. Antes perdías $600.</li></ul></div></div></div>
+
 <div class="show"><div><h2>Mirá cómo está tu empresa en quince preguntas</h2>
 <p>Clientes, números, caja, operación, y datos e IA. Con tus respuestas sale un puntaje por área y tres cosas para empezar a ordenar.</p>
 <p>El puntaje se calcula siempre igual, no lo decide la IA. Ella sólo te ayuda a leerlo.</p></div>
@@ -183,10 +200,13 @@ details.card>summary{font:700 16px var(--head);color:var(--ink)}
 </div></section>
 <section class="band dark" id="datos"><div class="wrap"><h2>Qué pasa con tus datos</h2><div class="pair">
 <p class="lead">Cada alumno ve el material de sus cursos y cada empresa ve sólo lo suyo. En «Mis datos» podés bajar lo que guardamos de vos, o borrarlo.</p>
-<p class="lead">Con la IA conectada, tu pregunta y los fragmentos del material que hacen falta van a Anthropic para armar la respuesta.</p></div></div></section>
+<p class="lead">Para armar la respuesta, tu pregunta y las partes del material que hacen falta van a Anthropic, la empresa de la IA. Si preguntás por tu empresa, también van sus números y su plan. El archivo de ventas se lee y no se guarda.</p></div></div></section>
 <section class="band" id="preguntas"><div class="wrap"><h2>Preguntas que nos harías</h2><div class="faq">
-<details open><summary>¿En qué cambia de usar un chat de IA cualquiera?</summary><p>CACHO busca primero en el material de tu curso y te muestra el fragmento que usó, así lo podés revisar. Además, el profesor decide qué material entra y qué actividades se publican.</p></details>
+<details open><summary>¿En qué cambia de usar un chat de IA cualquiera?</summary><p>CACHO busca primero en el material de tu curso y te muestra la parte que usó, así la podés revisar. Conoce los números que cargaste y se acuerda de lo que ya probaste. Y el profesor decide qué material entra y qué actividades se publican.</p></details>
 <details><summary>¿Se puede equivocar?</summary><p>Sí. Por eso la fuente queda al lado de la respuesta. Para una decisión importante, leela entera y consultalo con tu docente o con un profesional.</p></details>
+<details><summary>¿Reemplaza a mi contador o a un consultor?</summary><p>No. Te ayuda a llegar con las cuentas hechas y mejores preguntas. Antes de bajar precios, endeudarte o cambiar el equipo, te avisa qué mirar.</p></details>
+<details><summary>¿Tengo que cargar todo a mano?</summary><p>Las ventas las podés subir en un Excel o CSV. Los costos, los pagos y lo que tenés en caja los cargás vos. Todavía no se conecta solo con tu sistema de facturación.</p></details>
+<details><summary>¿Funciona por WhatsApp?</summary><p>Todavía no. En el prototipo hay una simulación para ver cómo sería, y no manda mensajes.</p></details>
 <details><summary>¿Qué pasa si el material no dice nada del tema?</summary><p>Te avisa que no tiene con qué contestar. Esa pregunta le queda al profesor, sin tu nombre, para que sepa qué falta en el curso.</p></details>
 <details><summary>¿La constancia es un título?</summary><p>No. Dice que practicaste ciertas habilidades y tiene un código para verificarla. No tiene valor académico oficial.</p></details>
 <details><summary>¿Ya lo puedo usar?</summary><p>Todavía no. Es un prototipo y sólo entran las personas invitadas.</p></details>
