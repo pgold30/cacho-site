@@ -75,7 +75,7 @@ details.card>summary{font:700 16px var(--head);color:var(--ink)}
 .top .wrap{display:flex;align-items:center;gap:26px;height:66px}
 .brand{display:flex;align-items:center;gap:9px;font:800 19px var(--head);letter-spacing:.01em;color:var(--ink);text-decoration:none}
 .brand img{height:34px}
-.top nav{display:flex;gap:22px;flex:1;justify-content:center}
+.top nav{display:flex;gap:22px;flex:1;justify-content:flex-end}
 .top nav a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:500}
 .top nav a:hover{color:var(--red)}
 .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center;padding-top:76px;padding-bottom:84px}
@@ -132,20 +132,21 @@ details.card>summary{font:700 16px var(--head);color:var(--ink)}
  .show{grid-template-columns:1fr;gap:24px}.show+.show{margin-top:52px}.show.flip>div:first-child{order:0}
  .hero{grid-template-columns:1fr;gap:36px;padding-top:44px;padding-bottom:52px}.three,.pair{grid-template-columns:1fr;gap:24px}.pair{gap:0}.top nav{display:none}
  .path{grid-template-columns:1fr;border-top:0;border-left:2px solid var(--ink);margin-left:5px}.path li{padding:0 0 14px 18px}.path li::before{left:-6px;top:6px}
- .band{padding:52px 0}.wrap{padding:0 18px}
+ .band{padding:52px 0}.wrap{padding-left:18px;padding-right:18px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.brand small{display:block;font:500 12px/1.2 Inter,sans-serif;letter-spacing:0;color:#5b6b80}
 </style>
 </head>
 <body>
 <header class="top" id="inicio"><div class="wrap">
-<a class="brand" href="#inicio"><img src="mark.png" alt="" width="30" height="34">CACHO</a>
+<a class="brand" href="#inicio"><img src="mark.png" alt="" width="30" height="34"><span>CACHO<small>de MATERIABIZ</small></span></a>
 <nav aria-label="Secciones"><a href="#formas">Qué hace</a><a href="#metodo">Método</a><a href="#docentes">Docentes</a><a href="#datos">Tus datos</a><a href="#preguntas">Preguntas</a></nav>
 </div></header>
 <main>
 <div class="wrap hero">
-<div><h1>Preguntale a tu curso antes de decidir.</h1>
-<p class="lead">CACHO contesta con el material de MATERIABIZ y te muestra de qué texto sacó la respuesta. Cuando el material no alcanza, te lo dice.</p>
+<div><h1>Antes de decidir en tu empresa, preguntale a CACHO.</h1>
+<p class="lead">CACHO contesta con el material de los cursos de MATERIABIZ y te muestra de qué texto sacó la respuesta. Cuando el material no alcanza, te lo dice.</p>
 <a class="btn primary" href="#formas">Ver qué hace</a></div>
 <div class="sample"><header>¿Cuánto puedo gastar para conseguir un cliente? <span class="chip">Ejemplo</span></header><div class="in">
 <p>Como referencia, hasta un tercio de lo que ese cliente te deja mientras dura, y que lo recuperes en menos de un año. <span class="chip blue">1</span></p>
@@ -153,7 +154,14 @@ details.card>summary{font:700 16px var(--head);color:var(--ink)}
 <blockquote><b>Economía unitaria</b><br>«…se busca que el LTV sea al menos tres veces el CAC…»</blockquote></div></div>
 </div>
 <section class="band soft" id="formas"><div class="wrap">
-<div class="show"><div><h2>Practicá con alguien que no te regala las respuestas</h2>
+<div class="show"><div><h2>Mirá cómo está tu empresa en quince preguntas</h2>
+<p>Clientes, números, caja, operación, y datos e IA. Con tus respuestas sale un puntaje por área y tres cosas para empezar a ordenar.</p>
+<p>El puntaje se calcula siempre igual, no lo decide la IA. Ella sólo te ayuda a leerlo.</p></div>
+<div class="sample"><header>Una panadería inventada <span class="chip">Ejemplo</span></header><div class="in">
+<dl class="bars"><dt>Clientes</dt><dd><i style="--v:67%"></i></dd><dd>67%</dd><dt>Números</dt><dd><i style="--v:33%"></i></dd><dd>33%</dd><dt>Caja</dt><dd><i style="--v:11%"></i></dd><dd>11%</dd><dt>Operación</dt><dd><i style="--v:67%"></i></dd><dd>67%</dd><dt>Datos e IA</dt><dd><i style="--v:33%"></i></dd><dd>33%</dd></dl>
+<p class="note"><b>Por dónde empezar:</b> calcular el margen de los cinco productos que más vende.</p></div></div></div>
+
+<div class="show flip"><div><h2>Practicá con alguien que no te regala las respuestas</h2>
 <p>Laura tiene una cafetería. Diego tiene una distribuidora que vende más que nunca y no llega a pagar los sueldos. Son personajes de práctica: contestan lo que les preguntás y nada más.</p>
 <p>Podés escribir o hablar. Al final ves qué averiguaste, qué te faltó y cómo la hubiera encarado alguien con experiencia.</p></div>
 <div class="sample"><header>Entrevista con Diego <span class="chip">Ejemplo</span></header><div class="in"><ul class="talk">
@@ -161,13 +169,6 @@ details.card>summary{font:700 16px var(--head);color:var(--ink)}
 <li class="me"><b>Vos</b>¿A cuántos días cobrás y a cuántos pagás?</li>
 <li><b>Diego</b>A los supermercados les vendo a 90 días. A los proveedores les pago a 30, sin excepción.</li></ul>
 <p class="note"><b>Te faltó preguntar</b> cuánta mercadería tiene parada en el depósito.</p></div></div></div>
-
-<div class="show flip"><div><h2>Mirá cómo está tu empresa en quince preguntas</h2>
-<p>Clientes, números, caja, operación, y datos e IA. Con tus respuestas sale un puntaje por área y tres cosas para empezar a ordenar.</p>
-<p>El puntaje se calcula siempre igual, no lo decide la IA. Ella sólo te ayuda a leerlo.</p></div>
-<div class="sample"><header>Una panadería inventada <span class="chip">Ejemplo</span></header><div class="in">
-<dl class="bars"><dt>Clientes</dt><dd><i style="--v:67%"></i></dd><dd>67%</dd><dt>Números</dt><dd><i style="--v:33%"></i></dd><dd>33%</dd><dt>Caja</dt><dd><i style="--v:11%"></i></dd><dd>11%</dd><dt>Operación</dt><dd><i style="--v:67%"></i></dd><dd>67%</dd><dt>Datos e IA</dt><dd><i style="--v:33%"></i></dd><dd>33%</dd></dl>
-<p class="note"><b>Por dónde empezar:</b> calcular el margen de los cinco productos que más vende.</p></div></div></div>
 </div></section>
 <section class="band" id="metodo"><div class="wrap"><h2>De una idea a un informe, en siete etapas</h2>
 <p class="lead">Contestás preguntas sobre el negocio que tenés en mente. Podés frenar y seguir otro día. Al final te llevás un informe en Word con lo que ya sabés, lo que estás suponiendo y lo que falta averiguar.</p><ol class="path"><li>Entrevista</li><li>Relevamiento</li><li>Diagnóstico</li><li>Aplicación</li><li>Validación</li><li>Entregable</li><li>Seguimiento</li></ol></div></section>
