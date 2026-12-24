@@ -20,6 +20,7 @@
 <style>
 :root{--ink:#1e293b;--red:#b81d24;--red-dark:#97161c;--blue:#2e75b6;--blue-dark:#22598c;--blue-soft:#eaf2fa;--page:#f3f5f9;--line:#e2e8f0;--muted:#5b6b80;--body:#475569;--green:#116b34;--amber:#9a5b00;--amber-soft:#fff8eb;--lift:0 1px 2px rgba(30,41,59,.05),0 24px 48px -30px rgba(30,41,59,.4);--head:"Plus Jakarta Sans",-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:96px}
 body{margin:0;font:16px/1.6 Inter,-apple-system,"Segoe UI",Roboto,sans-serif;background:#fff;color:var(--ink);-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0;letter-spacing:-.03em;font-weight:800;text-wrap:balance}
@@ -35,7 +36,7 @@ p{margin:0 0 12px}a{color:var(--blue-dark)}
 .top .wrap{display:flex;align-items:center;gap:26px;height:84px}
 .brand{display:flex;align-items:center;gap:12px;font:800 27px/1 var(--head);color:var(--ink);text-decoration:none}
 .brand img{height:54px;width:auto}.brand small{display:block;font:500 13.5px/1.2 Inter,sans-serif;color:var(--muted);margin-top:4px}
-.top nav{display:flex;gap:26px;flex:1;justify-content:flex-end}
+.top nav{display:flex;gap:24px;flex:1;justify-content:flex-end;white-space:nowrap}
 .top nav a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;padding:8px 0}.top nav a:hover{color:var(--red)}
 
 .hero{background:var(--page);border-bottom:1px solid var(--line)}
@@ -86,6 +87,9 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 .opts{margin:0;padding:0;list-style:none}.opts li{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px;font-size:15px}
 .opts li.ok{border-color:#9bd0ae;background:#e8f6ed;font-weight:600}
 
+.box .q{font:800 23px/1.3 var(--head);letter-spacing:-.03em;margin-bottom:18px}.told{background:#e8f6ed;border-radius:12px;padding:14px 16px}.box button.btn{cursor:pointer}
+.grades{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.grades .btn{font-size:15px;padding:12px 8px}.grades .btn[aria-pressed=true]{border-color:var(--blue);background:var(--blue-soft)}#back{margin-top:16px}
+
 .three{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
 .three article{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}.three h3{margin-bottom:10px}.three p{color:var(--body);margin:0}
 .path{display:grid;grid-template-columns:repeat(7,1fr);margin:40px 0 0;padding:0;list-style:none;border-top:2px solid var(--ink)}
@@ -96,9 +100,11 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 .faq summary{font:700 18px var(--head);cursor:pointer;padding:18px 0}.faq p{color:var(--body);margin:0 0 20px}
 .foot{padding:34px 0;border-top:1px solid var(--line);font-size:14.5px;color:var(--muted)}.foot .wrap{display:flex;align-items:center;gap:24px;flex-wrap:wrap}.foot img{height:74px;width:auto}
 
+@media(max-width:1130px){.top nav{gap:15px}.top nav a{font-size:14px}}
+@media(max-width:1000px){.top nav{display:none}}
 @media(max-width:900px){
  .hero .wrap,.show,.show.flip{grid-template-columns:minmax(0,1fr);gap:32px}.show.flip>div:first-child{order:0}
- .three,.pair,.ask{grid-template-columns:minmax(0,1fr)}.ask{gap:22px}.pair{gap:4px}.top nav{display:none}.band{padding:60px 0}
+ .three,.pair,.ask{grid-template-columns:minmax(0,1fr)}.ask{gap:22px}.pair{gap:4px}.band{padding:60px 0}
  .hero .wrap{padding-top:44px;padding-bottom:52px}
  .path{grid-template-columns:1fr;border-top:0;border-left:2px solid var(--ink);margin-left:6px}.path li{padding:0 0 16px 20px}.path li::before{left:-7px;top:6px}
 }
@@ -113,7 +119,7 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <body>
 <header class="top" id="inicio"><div class="wrap">
 <a class="brand" href="#inicio"><img src="mark.webp" alt="" width="48" height="54"><span>CACHO<small>de MATERIABIZ</small></span></a>
-<nav aria-label="Secciones"><a href="#probar">Probá una decisión</a><a href="#funciono">¿Funcionó?</a><a href="#ventas">Tus ventas</a><a href="#consultar">Consultas</a><a href="#docentes">Docentes</a><a href="#datos">Tus datos</a><a href="#preguntas">Preguntas</a></nav>
+<nav aria-label="Secciones"><a href="#probar">Probá una decisión</a><a href="#funciono">¿Funcionó?</a><a href="#ventas">Tus ventas</a><a href="#consultar">Consultas</a><a href="#repasar">Repasar</a><a href="#docentes">Docentes</a><a href="#datos">Tus datos</a><a href="#preguntas">Preguntas</a></nav>
 </div></header>
 <main>
 <section class="hero"><div class="wrap">
@@ -201,7 +207,21 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <p class="lead" style="margin:16px 0 0;max-width:42em">Contestás preguntas, frenás cuando querés y seguís otro día. Al final te llevás un informe en Word con lo que ya sabés, lo que estás suponiendo y lo que falta averiguar.</p>
 <ol class="path"><li>Entrevista</li><li>Relevamiento</li><li>Diagnóstico</li><li>Aplicación</li><li>Validación</li><li>Entregable</li><li>Seguimiento</li></ol></div></section>
 
-<section class="band soft" id="docentes"><div class="wrap show flip">
+<section class="band soft" id="repasar"><div class="wrap show">
+<div class="text"><h2>Para que no se te olvide lo que viste en clase</h2>
+<p>Elegís una clase y CACHO te propone ocho preguntas cortas. Te quedás con las que te sirven, corregís las que quieras o escribís las tuyas.</p>
+<p>Las que sabés vuelven cada vez más espaciadas. Las que no, al día siguiente. Lleva unos minutos.</p>
+<p>Con las mismas tarjetas podés hacer un cuestionario. Si te equivocás, te muestra qué decía la clase.</p></div>
+<div class="box"><header>Economía unitaria <span class="chip">Probala</span></header>
+<p class="q">¿Cuántas unidades tenés que vender para no perder ni ganar?</p>
+<button class="btn primary" type="button" id="see">Ver la respuesta</button>
+<div id="told" hidden><p class="told">Los costos fijos del período divididos por el margen de contribución unitario.</p>
+<p class="hint">¿Te acordaste?</p>
+<div class="grades"><button class="btn" type="button" data-back="mañana">No me acordé</button><button class="btn" type="button" data-back="en 3 días">Me costó</button><button class="btn" type="button" data-back="en 7 días">La sabía</button></div></div>
+<p class="note" id="back" role="status" hidden></p></div>
+</div></section>
+
+<section class="band" id="docentes"><div class="wrap show flip">
 <div class="text"><h2>Si das el curso, la última palabra es tuya</h2>
 <p>CACHO arma el borrador de un cuestionario o de un caso, con la frase del texto que respalda cada respuesta. Lo corregís como quieras. Tus alumnos lo ven recién cuando lo publicás.</p>
 <p>También ves qué preguntaron y el material no contestó, y en qué tema le cuesta más a cada uno. A quien practicó lo suficiente le podés emitir una constancia.</p></div>
@@ -228,6 +248,8 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 </main>
 <footer class="foot"><div class="wrap"><img src="logo.webp" alt="CACHO, el consultor inteligente de MATERIABIZ" width="221" height="74" loading="lazy"><span>Es un prototipo y todavía no está abierto al público.</span></div></footer>
 <script>
+document.getElementById("see").onclick = e => { e.target.hidden = true; document.getElementById("told").hidden = false; document.querySelector("[data-back]").focus({preventScroll:true}); };
+document.querySelectorAll("[data-back]").forEach((b, i, all) => { b.onclick = () => { all.forEach(x => x.setAttribute("aria-pressed", x === b)); const m = document.getElementById("back"); m.hidden = false; m.textContent = `En CACHO, esta tarjeta te volvería a aparecer ${b.dataset.back}.`; }; });
 // The example above: one invented product, worked out on this page. Nothing is stored or sent.
 const $ = id => document.getElementById(id), num = n => Math.round(n).toLocaleString("es-AR"), sign = n => (n > 0 ? "+" : "") + n + "%";
 const PRICE = 12000, COST = 7440, UNITS = 1500, TODAY = (PRICE - COST) * UNITS;
