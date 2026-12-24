@@ -5,10 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>CACHO · El consultor inteligente de MATERIABIZ</title>
-<meta name="description" content="CACHO contesta con el material de los cursos de MATERIABIZ y los números de tu empresa, y te muestra en qué se apoyó.">
+<meta name="description" content="Mirá cómo viene tu caja, probá una decisión antes de tomarla y preguntá con los cursos de MATERIABIZ a mano.">
 <meta property="og:title" content="CACHO · El consultor inteligente de MATERIABIZ">
-<meta property="og:description" content="Contesta con el material de los cursos y los números de tu empresa, y te muestra en qué se apoyó.">
-<meta property="og:image" content="https://pgold30.github.io/cacho-site/mark.png">
+<meta property="og:description" content="Mirá cómo viene tu caja, probá una decisión antes de tomarla y preguntá con los cursos de MATERIABIZ a mano.">
+<meta property="og:image" content="https://pgold30.github.io/cacho-site/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="es_AR">
 <meta name="referrer" content="no-referrer">
 <link rel="icon" href="mark.png">
@@ -16,195 +18,188 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"></noscript>
 <style>
-/* Tokens come from the chosen Stitch design (option A). */
-:root{--ink:#1e293b;--red:#b81d24;--red-dark:#97161c;--blue:#2e75b6;--blue-dark:#22598c;--blue-soft:#eaf2fa;--bg:#f8fafc;--line:#e2e8f0;--muted:#5b6b80;--green:#116b34;--amber:#9a5b00;--amber-soft:#fff8eb;--head:"Plus Jakarta Sans",-apple-system,"Segoe UI",sans-serif}
+:root{--ink:#1e293b;--red:#b81d24;--red-dark:#97161c;--blue:#2e75b6;--blue-dark:#22598c;--blue-soft:#eaf2fa;--page:#f3f5f9;--line:#e2e8f0;--muted:#5b6b80;--body:#475569;--green:#116b34;--amber:#9a5b00;--amber-soft:#fff8eb;--lift:0 1px 2px rgba(30,41,59,.05),0 24px 48px -30px rgba(30,41,59,.4);--head:"Plus Jakarta Sans",-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box}
-[hidden]{display:none!important}
-html{scroll-behavior:smooth}
-body{margin:0;font:15px/1.6 Inter,-apple-system,"Segoe UI",Roboto,sans-serif;background:#fff;color:var(--ink);-webkit-font-smoothing:antialiased}
-h1,h2,h3,h4{font-family:var(--head);line-height:1.2;margin:0;letter-spacing:-.02em}
-h1{font-size:26px}h2{font-size:21px}h3{font-size:16px}h4{font-size:14px;letter-spacing:0}
-p{margin:0 0 10px}
-a{color:var(--blue-dark)}
-button,.btn{font:600 14px/1.3 Inter,sans-serif;border:1px solid #cbd5e1;background:#fff;color:var(--ink);border-radius:8px;padding:9px 14px;cursor:pointer;text-decoration:none;display:inline-block;transition:background .15s,border-color .15s}
-button:hover,.btn:hover{border-color:#94a3b8}
-button.primary,.btn.primary{background:var(--red);border-color:var(--red);color:#fff}
-button.primary:hover,.btn.primary:hover{background:var(--red-dark)}
-button.link{border:0;background:none;padding:4px 0;color:var(--blue-dark);font-weight:500;text-align:left}
-button.link:hover{text-decoration:underline}
-button.link+button.link{margin-left:14px}
-legend{float:left;width:100%;padding:0;margin-bottom:6px}legend+*{clear:both}
-button:disabled{opacity:.55;cursor:default}
-:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-input,select,textarea{font:inherit;width:100%;padding:9px 11px;border:1px solid #cbd5e1;border-radius:8px;background:#fff;color:var(--ink)}
-input[type=checkbox],input[type=radio]{width:auto;accent-color:var(--red)}
-textarea{min-height:84px;resize:vertical}
-textarea.fit{field-sizing:content;min-height:42px;resize:none}
-label{display:block;font-size:13px;font-weight:600}
-label>input,label>select,label>textarea{margin-top:5px;font-weight:400}
-label.inline{display:flex;gap:9px;align-items:flex-start;font-weight:400;font-size:14px;margin:8px 0}
-label.inline input{margin-top:4px}
-.muted{color:var(--muted);font-size:13.5px}
-.row{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}
-.row>label{flex:1;min-width:150px}
-.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;align-items:center}
-.stack>*+*{margin-top:14px}
-.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;align-items:start}
-.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}
-.card>h3{margin-bottom:6px}
-.chip{display:inline-block;font-size:12px;font-weight:600;padding:3px 9px;border-radius:6px;background:#eef2f6;white-space:nowrap}
-.chip.blue{background:var(--blue-soft);color:var(--blue-dark)}
-.chip.red{background:#fdecec;color:var(--red-dark)}
-.chip.green{background:#e8f6ed;color:var(--green)}
-.chip.amber{background:var(--amber-soft);color:var(--amber)}
-.verde{color:var(--green);font-weight:600}.amarillo{color:var(--amber);font-weight:600}.rojo{color:var(--red-dark);font-weight:600}
-.scroll{overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-size:13.5px}
-th{font-weight:600;color:var(--muted);font-size:12.5px}
-td,th{border-bottom:1px solid var(--line);text-align:left;padding:9px 10px 9px 0;vertical-align:top}
-tr:last-child td{border-bottom:0}
-pre{white-space:pre-wrap;font:inherit;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px}
-details summary{cursor:pointer;font-weight:600;color:var(--blue-dark)}
-#toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 18px;border-radius:10px;max-width:min(560px,92vw);display:none;z-index:30}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;font:16px/1.6 Inter,-apple-system,"Segoe UI",Roboto,sans-serif;background:#fff;color:var(--ink);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0;letter-spacing:-.03em;font-weight:800;text-wrap:balance}
+h1{font-size:clamp(36px,4.7vw,56px);line-height:1.05}h2{font-size:clamp(27px,3.2vw,38px)}h3{font-size:18px;letter-spacing:-.02em}
+p{margin:0 0 12px}a{color:var(--blue-dark)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+.btn{font:600 16px/1.3 Inter,sans-serif;border:1px solid #cbd5e1;background:#fff;color:var(--ink);border-radius:10px;padding:14px 22px;text-decoration:none;display:inline-block;transition:background .15s,border-color .15s}
+.btn:hover{border-color:#94a3b8}.btn.primary{background:var(--red);border-color:var(--red);color:#fff}.btn.primary:hover{background:var(--red-dark)}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
 
-details.card>summary{font:700 16px var(--head);color:var(--ink)}
-
-/* ---- site ---- */
-.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
 .top{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;gap:26px;height:66px}
-.brand{display:flex;align-items:center;gap:9px;font:800 19px var(--head);letter-spacing:.01em;color:var(--ink);text-decoration:none}
-.brand img{height:34px}
-.top nav{display:flex;gap:22px;flex:1;justify-content:flex-end}
-.top nav a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:500}
-.top nav a:hover{color:var(--red)}
-.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center;padding-top:76px;padding-bottom:84px}
-.hero h1{font-size:clamp(34px,4.5vw,52px);line-height:1.07;font-weight:800;letter-spacing:-.035em;margin-bottom:20px;text-wrap:balance}
-.lead{font-size:18px;color:#475569;max-width:34em;margin-bottom:26px}
-.sample{border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 18px 40px -24px rgba(30,41,59,.35)}
-.sample header{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 18px;background:var(--bg);border-bottom:1px solid var(--line);font-weight:600;font-size:14px}
-.sample div.in{padding:20px}
-.sample blockquote{margin:14px 0 0;padding:12px 14px;background:var(--blue-soft);border-radius:8px;font-size:13.5px}
-.band{padding:76px 0}
-.band.soft{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.band.dark{background:var(--ink);color:#fff}
-.band h2{font-size:clamp(26px,3vw,34px);font-weight:800;letter-spacing:-.03em;margin-bottom:12px;text-wrap:balance}
-.band.dark p,.band.dark .lead{color:#cbd5e1}
-.three{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:34px}
-.three h3{font-size:18px;margin-bottom:8px}
-.three p{color:#475569}.band.dark .three p{color:#cbd5e1}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:18px}
-.path{display:grid;grid-template-columns:repeat(7,1fr);gap:0;margin:34px 0 0;padding:0;list-style:none;border-top:2px solid var(--ink)}
-.path li{padding:14px 10px 0 0;font:600 14px var(--head);position:relative}
-.path li::before{content:"";position:absolute;top:-6px;left:0;width:10px;height:10px;border-radius:50%;background:var(--red)}
-.roles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
-.role{text-align:left;padding:20px;border-radius:12px}
-.role b{display:block;font:700 17px var(--head);margin-bottom:5px}
-.role span{font-weight:400;color:var(--muted);font-size:13.5px;line-height:1.45;display:block}
-.role:hover{border-color:var(--red)}
-.foot{padding:28px 0;font-size:13.5px;color:var(--muted)}
-.login{max-width:400px;margin-top:26px}
+.top .wrap{display:flex;align-items:center;gap:26px;height:84px}
+.brand{display:flex;align-items:center;gap:12px;font:800 27px/1 var(--head);color:var(--ink);text-decoration:none}
+.brand img{height:54px;width:auto}.brand small{display:block;font:500 13.5px/1.2 Inter,sans-serif;color:var(--muted);margin-top:4px}
+.top nav{display:flex;gap:26px;flex:1;justify-content:flex-end}
+.top nav a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;padding:8px 0}.top nav a:hover{color:var(--red)}
 
-.show{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
-.show+.show{margin-top:72px}
-.show.flip>div:first-child{order:2}
-.show h3{font-size:clamp(21px,2.3vw,26px);font-weight:800;margin-bottom:12px;text-wrap:balance}
-.show p{color:#475569;font-size:16px;max-width:34em}
-.show .sample{background:#fff}.sample p{font-size:14.5px;color:var(--ink)}
-.talk{margin:0;padding:0;list-style:none}
-.talk li{padding:10px 14px;border-radius:10px;background:var(--bg);margin:0 36px 10px 0;font-size:14.5px}
-.talk li.me{background:var(--blue-soft);margin:0 0 10px 36px}
-.talk b{display:block;font-size:12.5px;color:var(--muted);font-weight:600}
-.sample .note{border-top:1px solid var(--line);margin:16px 0 0;padding-top:14px}
-.bars{display:grid;grid-template-columns:auto 1fr auto;gap:12px 16px;align-items:center;margin:0;font-size:14.5px}
-.bars dt{font-weight:600}.bars dd{margin:0}
-.bars i.low{background-image:linear-gradient(var(--red),var(--red))!important}.bars i{display:block;height:8px;border-radius:4px;background:linear-gradient(var(--blue),var(--blue)) 0/var(--v) 100% no-repeat #e8edf3}
-.opts{margin:0 0 4px;padding:0;list-style:none}
-.opts li{border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin-bottom:8px;font-size:14.5px}
+.hero{background:var(--page);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.08fr;gap:60px;align-items:center;padding-top:72px;padding-bottom:80px}
+.lead{font-size:19px;color:var(--body);max-width:32em;margin:22px 0 28px}
+.box{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--lift);padding:24px}
+.box>header{display:flex;justify-content:space-between;align-items:center;gap:12px;font:700 16px/1.35 var(--head);margin-bottom:16px}
+.box p{font-size:15px}.box>:last-child{margin-bottom:0}
+.chip{flex:none;font:600 12.5px/1.4 Inter,sans-serif;padding:3px 10px;border-radius:7px;background:#eef2f6;color:#475569}
+.chip.amber{background:var(--amber-soft);color:var(--amber)}.chip.blue{background:var(--blue-soft);color:var(--blue-dark)}
+.bad{color:var(--red-dark)}.good{color:var(--green)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 22px}
+.tiles div{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.tiles dt{font-size:13px;color:var(--muted)}.tiles dd{margin:2px 0 0;font:800 21px/1.2 var(--head);letter-spacing:-.03em}
+.cols{display:grid;grid-template-columns:repeat(8,1fr);gap:12px;height:190px;border-bottom:1px solid #cbd5e1}
+.cols div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;font:600 12px/1.3 Inter,sans-serif}
+.cols i{display:block;width:100%;max-width:38px;height:calc(var(--v)*1.6px);background:var(--blue);border-radius:4px 4px 0 0;margin-top:5px}.cols .low i{background:#e0a030}
+.names{display:grid;grid-template-columns:repeat(8,1fr);gap:12px;text-align:center;font-size:12.5px;color:var(--muted);margin:6px 0 18px}
+.note{border-top:1px solid var(--line);padding-top:14px}
+
+.band{padding:92px 0}.band.soft{background:var(--page);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.show{display:grid;grid-template-columns:1fr 1.12fr;gap:64px;align-items:center}
+.show.flip>div:first-child{order:2}.show.flip{grid-template-columns:1.12fr 1fr}
+.show h2{margin-bottom:16px}.text p{color:var(--body);font-size:17px;max-width:33em}
+
+.move{display:block;margin-bottom:18px;font-weight:600;font-size:15px}
+.move span{display:flex;justify-content:space-between;gap:12px}
+.move input{appearance:none;-webkit-appearance:none;display:block;width:100%;height:32px;margin:4px 0 0;background:linear-gradient(#d8e0ea,#d8e0ea) center/100% 6px no-repeat;border-radius:6px;cursor:pointer}
+.move input::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:var(--red);border:3px solid #fff;box-shadow:0 1px 5px rgba(30,41,59,.45)}
+.move input::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--red);border:3px solid #fff;box-shadow:0 1px 5px rgba(30,41,59,.45)}
+.result{background:var(--page);border-radius:14px;padding:20px}
+.result strong{display:block;font:800 25px/1.2 var(--head);letter-spacing:-.03em;margin-bottom:10px}
+.result dl{display:grid;grid-template-columns:1fr auto;gap:6px 14px;margin:0 0 12px;font-size:15px}.result dd{margin:0;text-align:right;font-weight:600}.result dt{color:var(--body)}.result p{margin:0}
+
+.big{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 18px}.big div{background:var(--page);border-radius:14px;padding:16px 18px}
+.big b{display:block;font:800 29px/1.15 var(--head);letter-spacing:-.03em}.big span{font-size:14.5px;color:var(--body)}
+.swing{display:grid;grid-template-columns:minmax(0,1.1fr) 1.3fr 48px;gap:14px;align-items:center;padding:11px 0;border-top:1px solid var(--line);font-size:15px}
+.swing b{text-align:right}.swing div{position:relative;height:12px;background:linear-gradient(90deg,transparent calc(50% - .5px),#94a3b8 calc(50% - .5px) calc(50% + .5px),transparent calc(50% + .5px))}
+.swing i{position:absolute;top:0;height:100%;width:calc(var(--v)*2%)}.swing .down{right:50%;background:var(--red);border-radius:4px 0 0 4px}.swing .up{left:50%;background:var(--blue);border-radius:0 4px 4px 0}
+
+blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-radius:12px;font-size:14.5px}
+.talk{margin:0;padding:0;list-style:none}.talk li{padding:11px 15px;border-radius:14px 14px 14px 4px;background:var(--page);margin:0 40px 10px 0;font-size:15px}
+.talk li.me{background:var(--blue-soft);margin:0 0 10px 40px;border-radius:14px 14px 4px 14px}.talk b{display:block;font-size:13px;color:var(--muted);font-weight:600}
+.opts{margin:0;padding:0;list-style:none}.opts li{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px;font-size:15px}
 .opts li.ok{border-color:#9bd0ae;background:#e8f6ed;font-weight:600}
-.faq{max-width:780px;margin-top:22px}
-.faq details{border-top:1px solid var(--line);padding:16px 0}
-.faq details:last-child{border-bottom:1px solid var(--line)}
-.faq summary{font:700 17px var(--head);color:var(--ink)}
-.faq p{color:#475569;font-size:16px;margin:10px 0 0}
 
-@media(max-width:820px){
- .show{grid-template-columns:1fr;gap:24px}.show+.show{margin-top:52px}.show.flip>div:first-child{order:0}
- .hero{grid-template-columns:1fr;gap:36px;padding-top:44px;padding-bottom:52px}.three,.pair{grid-template-columns:1fr;gap:24px}.pair{gap:0}.top nav{display:none}
- .path{grid-template-columns:1fr;border-top:0;border-left:2px solid var(--ink);margin-left:5px}.path li{padding:0 0 14px 18px}.path li::before{left:-6px;top:6px}
- .band{padding:52px 0}.wrap{padding-left:18px;padding-right:18px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.three article{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}.three h3{margin-bottom:10px}.three p{color:var(--body);margin:0}
+.path{display:grid;grid-template-columns:repeat(7,1fr);margin:40px 0 0;padding:0;list-style:none;border-top:2px solid var(--ink)}
+.path li{padding:16px 10px 0 0;font:700 15px var(--head);position:relative}
+.path li::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--red)}
+.dark{background:var(--ink);color:#fff}.pair{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:20px}.dark p{color:#cbd5e1;font-size:17px}
+.ask{display:grid;grid-template-columns:1fr 2fr;gap:56px;align-items:start}.faq details{border-top:1px solid var(--line)}.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{font:700 18px var(--head);cursor:pointer;padding:18px 0}.faq p{color:var(--body);margin:0 0 20px}
+.foot{padding:34px 0;border-top:1px solid var(--line);font-size:14.5px;color:var(--muted)}.foot .wrap{display:flex;align-items:center;gap:24px;flex-wrap:wrap}.foot img{height:74px;width:auto}
+
+@media(max-width:900px){
+ .hero .wrap,.show,.show.flip{grid-template-columns:minmax(0,1fr);gap:32px}.show.flip>div:first-child{order:0}
+ .three,.pair,.ask{grid-template-columns:minmax(0,1fr)}.ask{gap:22px}.pair{gap:4px}.top nav{display:none}.band{padding:60px 0}
+ .hero .wrap{padding-top:44px;padding-bottom:52px}
+ .path{grid-template-columns:1fr;border-top:0;border-left:2px solid var(--ink);margin-left:6px}.path li{padding:0 0 16px 20px}.path li::before{left:-7px;top:6px}
+}
+@media(max-width:560px){
+ .wrap{padding:0 18px}.top .wrap{height:76px}.brand img{height:48px}.brand{font-size:24px}.lead{font-size:18px}
+ .box{padding:18px}.tiles{gap:8px}.tiles div{padding:10px}.tiles dt{font-size:12px;line-height:1.35;min-height:2.7em}.tiles dd{font-size:16.5px;white-space:nowrap}
+ .cols,.names{gap:5px}.cols div{font-size:10.5px;letter-spacing:-.03em}.big b{font-size:24px}.talk li{margin-right:20px}.talk li.me{margin-left:20px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-.brand small{display:block;font:500 12px/1.2 Inter,sans-serif;letter-spacing:0;color:#5b6b80}
 </style>
 </head>
 <body>
 <header class="top" id="inicio"><div class="wrap">
-<a class="brand" href="#inicio"><img src="mark.png" alt="" width="30" height="34"><span>CACHO<small>de MATERIABIZ</small></span></a>
-<nav aria-label="Secciones"><a href="#formas">Qué hace</a><a href="#metodo">Método</a><a href="#docentes">Docentes</a><a href="#datos">Tus datos</a><a href="#preguntas">Preguntas</a></nav>
+<a class="brand" href="#inicio"><img src="mark.webp" alt="" width="48" height="54"><span>CACHO<small>de MATERIABIZ</small></span></a>
+<nav aria-label="Secciones"><a href="#probar">Probá una decisión</a><a href="#ventas">Tus ventas</a><a href="#consultar">Consultas</a><a href="#docentes">Docentes</a><a href="#datos">Tus datos</a><a href="#preguntas">Preguntas</a></nav>
 </div></header>
 <main>
-<div class="wrap hero">
+<section class="hero"><div class="wrap">
 <div><h1>Antes de decidir en tu empresa, preguntale a CACHO.</h1>
-<p class="lead">CACHO contesta con el material de los cursos de MATERIABIZ y con los números de tu empresa. Te muestra en qué se apoyó y, si le falta un dato, te lo pide.</p>
-<a class="btn primary" href="#formas">Ver qué hace</a></div>
-<div class="sample"><header>¿Me conviene sacar un préstamo para pagar el aguinaldo? <span class="chip">Ejemplo</span></header><div class="in">
+<p class="lead">Te muestra cómo viene tu caja, te deja probar una decisión antes de tomarla y te contesta con los cursos de MATERIABIZ y tus números.</p>
+<div class="acts"><a class="btn primary" href="#probar">Probar una decisión</a><a class="btn" href="#consultar">Ver una consulta</a></div></div>
+<div class="box"><header>Una panadería inventada <span class="chip">Ejemplo</span></header>
+<dl class="tiles"><div><dt>Plata en caja</dt><dd>$2,5 M</dd></div><div><dt>Semana más justa</dt><dd>$400 mil</dd></div><div><dt>Le queda por mes</dt><dd>$3,9 M</dd></div></dl>
+<div class="cols" role="img" aria-label="Caja de las próximas ocho semanas, en millones de pesos: 3; 3,5; 0,4; 0,9; 2,3; 1,3; 1,8 y 2,3.">
+<div>3<i style="--v:86"></i></div><div>3,5<i style="--v:100"></i></div><div class="low">0,4<i style="--v:11"></i></div><div>0,9<i style="--v:26"></i></div><div>2,3<i style="--v:66"></i></div><div>1,3<i style="--v:37"></i></div><div>1,8<i style="--v:51"></i></div><div>2,3<i style="--v:66"></i></div></div>
+<div class="names" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span></div>
+<p>Caja al final de cada semana, en millones de pesos.</p>
+<p class="note"><b>Para mirar hoy:</b> si cobra 10% menos, se queda sin plata en la semana 3, la del aguinaldo.</p></div>
+</div></section>
+
+<section class="band" id="probar"><div class="wrap show">
+<div class="text"><h2>¿Subo el precio o hago una promo? Movelo y mirá</h2>
+<p>Cambiás el precio, la cantidad, el costo o un gasto nuevo. CACHO te dice cuánto ganarías, cuánto tenés que vender para no perder y qué pasa con tu caja.</p>
+<p>Si te convence, lo sumás a tu plan. En la fecha que elegís, te pregunta cómo te fue.</p>
+<p>Este ejemplo funciona. Movelo: no guarda ni manda nada.</p></div>
+<div class="box"><header>Docena de facturas <span class="chip">Ejemplo</span></header>
+<label class="move"><span>Precio <output id="price">$13.200 (+10%)</output></span><input type="range" id="p" min="-30" max="30" step="1" value="10"></label>
+<label class="move"><span>Cantidad por mes <output id="units">1.425 (-5%)</output></span><input type="range" id="q" min="-50" max="50" step="1" value="-5"></label>
+<div class="result" aria-live="polite"><strong id="verdict" class="good">Ganarías $1.368.000 más por mes</strong>
+<dl><dt>Hoy deja</dt><dd>$6.840.000</dd><dt>Con el cambio</dt><dd id="after">$8.208.000</dd></dl>
+<p id="need">Para ganar lo mismo que hoy alcanza con vender 1.188 por mes, 21% menos.</p></div>
+<p style="margin-top:14px;color:var(--muted);font-size:14px">Costo de cada docena: $7.440. Cuánto cambian las ventas lo ponés vos; es una cuenta, no un pronóstico.</p></div>
+</div></section>
+
+<section class="band soft" id="ventas"><div class="wrap show flip">
+<div class="text"><h2>¿Vendés más, o sólo está todo más caro?</h2>
+<p>Subís tus ventas en Excel, o el archivo que exporta tu sistema de facturación. Con ocho semanas, CACHO separa cuánto creciste en pesos y cuánto en cantidad.</p>
+<p>También te muestra tus mejores días y qué productos suben o bajan. Si el archivo viene desprolijo, junta los nombres repetidos y te avisa qué renglones dejó afuera.</p>
+<p>Las cuentas las hace el sistema, no la IA.</p></div>
+<div class="box"><header>Últimas cuatro semanas <span class="chip">Ejemplo</span></header>
+<div class="big"><div><b>+3%</b><span>en pesos</span></div><div><b class="bad">-7%</b><span>en cantidad</span></div></div>
+<p>Entra más plata porque subieron los precios, no porque se venda más.</p>
+<div class="swing"><span>Sándwiches de miga</span><div><i class="down" style="--v:17"></i></div><b>-17%</b></div>
+<div class="swing"><span>Facturas</span><div><i class="down" style="--v:10"></i></div><b>-10%</b></div>
+<div class="swing"><span>Tortas</span><div><i class="up" style="--v:23"></i></div><b>+23%</b></div></div>
+</div></section>
+
+<section class="band" id="consultar"><div class="wrap show">
+<div class="text"><h2>Preguntá, y mirá de dónde sale la respuesta</h2>
+<p>CACHO busca en el material de tu curso, mira los números que cargaste y te muestra la parte que usó. Si le falta un dato, te lo pide.</p>
+<p>Antes de bajar precios o endeudarte, te avisa qué mirar primero.</p></div>
+<div class="box"><header>¿Me conviene sacar un préstamo para pagar el aguinaldo? <span class="chip">Ejemplo</span></header>
 <p>Todavía no. Según tus números, pagás el aguinaldo en la semana 3 y te quedan $400.000. Llegás, pero justo.</p>
 <p>Si cobrás 10% menos, ahí te falta plata. Antes de endeudarte, probá cobrar antes y pagarles más tarde a los proveedores. <span class="chip blue">1</span></p>
 <p><b>Te falta un dato:</b> cuánto cobraste de verdad la última semana.</p>
-<blockquote><b>1. Del curso: Caja y capital de trabajo</b><br>«El ciclo […] suma los días de inventario y los días de cobro y resta los días de pago a proveedores.»</blockquote></div></div>
-</div>
-<section class="band soft" id="formas"><div class="wrap">
-<div class="show"><div><h2>Enterate hoy si en tres semanas te falta plata</h2>
-<p>Cargás cuánto tenés, cuánto cobrás y qué pagos grandes vienen. CACHO te arma las próximas ocho semanas y te muestra qué pasa si cobrás menos o si te pagan tarde.</p>
-<p>También compara hasta doce productos: cuál te deja más y cuál vendés por debajo del costo. Podés subir tus ventas en Excel o lo que exporta tu sistema de facturación.</p>
-<p>Las cuentas las hace el sistema, no la IA.</p></div>
-<div class="sample"><header>La caja de una panadería inventada <span class="chip">Ejemplo</span></header><div class="in">
-<dl class="bars"><dt>Semana 1</dt><dd><i style="--v:86%"></i></dd><dd>$3.000.000</dd><dt>Semana 2</dt><dd><i style="--v:100%"></i></dd><dd>$3.500.000</dd><dt>Semana 3</dt><dd><i class="low" style="--v:11%"></i></dd><dd><b>$400.000</b></dd><dt>Semana 4</dt><dd><i style="--v:26%"></i></dd><dd>$900.000</dd></dl>
-<p class="note"><b>Para mirar hoy:</b> si cobra 10% menos, se queda sin plata en la semana 3, la del aguinaldo.</p></div></div></div>
+<blockquote><b>1. Del curso: Caja y capital de trabajo</b><br>«El ciclo […] suma los días de inventario y los días de cobro y resta los días de pago a proveedores.»</blockquote></div>
+</div></section>
 
-<div class="show flip"><div><h2>Decidiste algo. CACHO te pregunta cómo te fue</h2>
-<p>Anotás el paso, el número que vas a mirar y la fecha. Ese día te pregunta. Lo que contestás queda guardado y lo tiene en cuenta la próxima vez que te aconseja.</p>
-<p>Hoy lo hace dentro de CACHO, y podés agendar la fecha en tu calendario. Por WhatsApp todavía es una simulación.</p></div>
-<div class="sample"><header>Así sería por WhatsApp <span class="chip amber">Simulación</span></header><div class="in"><ul class="talk">
+<section class="band soft"><div class="wrap show flip">
+<div class="text"><h2>Decidiste algo. CACHO te pregunta cómo te fue</h2>
+<p>Anotás el paso, el número que vas a mirar y la fecha. Lo que contestás queda guardado y lo tiene en cuenta la próxima vez que te aconseja.</p>
+<p>Hoy te lo pregunta dentro de CACHO, y podés agendar la fecha en tu calendario. Por WhatsApp todavía es una simulación.</p></div>
+<div class="box"><header>Así sería por WhatsApp <span class="chip amber">Simulación</span></header><ul class="talk">
 <li><b>CACHO</b>Hoy tocaba revisar esto: «Subir el precio de los sándwiches de miga a $18.000 la docena». ¿Lo hiciste?</li>
 <li class="me"><b>Vos</b>Sí. Vendí 39 docenas, antes 42.</li>
-<li><b>CACHO</b>Vendiste un poco menos, pero ahora cada docena te deja $2.400. Antes perdías $600.</li></ul></div></div></div>
-
-<div class="show"><div><h2>Mirá cómo está tu empresa en quince preguntas</h2>
-<p>Clientes, números, caja, operación, y datos e IA. Con tus respuestas sale un puntaje por área y tres cosas para empezar a ordenar.</p>
-<p>El puntaje se calcula siempre igual, no lo decide la IA. Ella sólo te ayuda a leerlo.</p></div>
-<div class="sample"><header>Una panadería inventada <span class="chip">Ejemplo</span></header><div class="in">
-<dl class="bars"><dt>Clientes</dt><dd><i style="--v:67%"></i></dd><dd>67%</dd><dt>Números</dt><dd><i style="--v:33%"></i></dd><dd>33%</dd><dt>Caja</dt><dd><i style="--v:11%"></i></dd><dd>11%</dd><dt>Operación</dt><dd><i style="--v:67%"></i></dd><dd>67%</dd><dt>Datos e IA</dt><dd><i style="--v:33%"></i></dd><dd>33%</dd></dl>
-<p class="note"><b>Por dónde empezar:</b> calcular el margen de los cinco productos que más vende.</p></div></div></div>
-
-<div class="show flip"><div><h2>Practicá con alguien que no te regala las respuestas</h2>
-<p>Laura tiene una cafetería. Diego tiene una distribuidora que vende más que nunca y no llega a pagar los sueldos. Son personajes de práctica: contestan lo que les preguntás y nada más.</p>
-<p>Podés escribir o hablar. Al final ves qué averiguaste, qué te faltó y cómo la hubiera encarado alguien con experiencia.</p></div>
-<div class="sample"><header>Entrevista con Diego <span class="chip">Ejemplo</span></header><div class="in"><ul class="talk">
-<li><b>Diego</b>El año viene bárbaro en ventas, pero no llego a fin de mes. No lo entiendo.</li>
-<li class="me"><b>Vos</b>¿A cuántos días cobrás y a cuántos pagás?</li>
-<li><b>Diego</b>A los supermercados les vendo a 90 días. A los proveedores les pago a 30, sin excepción.</li></ul>
-<p class="note"><b>Te faltó preguntar</b> cuánta mercadería tiene parada en el depósito.</p></div></div></div>
+<li><b>CACHO</b>Vendiste un poco menos, pero ahora cada docena te deja $2.400. Antes perdías $600.</li></ul></div>
 </div></section>
-<section class="band" id="metodo"><div class="wrap"><h2>De una idea a un informe, en siete etapas</h2>
-<p class="lead">Contestás preguntas sobre el negocio que tenés en mente. Podés frenar y seguir otro día. Al final te llevás un informe en Word con lo que ya sabés, lo que estás suponiendo y lo que falta averiguar.</p><ol class="path"><li>Entrevista</li><li>Relevamiento</li><li>Diagnóstico</li><li>Aplicación</li><li>Validación</li><li>Entregable</li><li>Seguimiento</li></ol></div></section>
-<section class="band soft" id="docentes"><div class="wrap">
-<div class="show"><div><h2>Si das el curso, la última palabra es tuya</h2>
-<p>Elegís un material y CACHO arma el borrador de un cuestionario o de un caso, con la frase del texto que respalda cada respuesta. Lo corregís como quieras. Tus alumnos lo ven recién cuando lo publicás.</p>
+
+<section class="band"><div class="wrap"><h2>También te sirve para</h2><div class="three">
+<article><h3>Llevarle un informe al contador</h3><p>Una página con tu caja, tus productos, tus ventas y lo que decidiste. La imprimís o la guardás en PDF. No la escribe la IA.</p></article>
+<article><h3>Saber por dónde empezar</h3><p>Quince preguntas sobre clientes, números, caja, operación, y datos e IA. Te da un puntaje por área y tres cosas para ordenar primero.</p></article>
+<article><h3>Practicar una charla difícil</h3><p>Diego vende más que nunca y no llega a pagar los sueldos. Entrevistalo, escribiendo o hablando, y al final mirá qué te faltó preguntar.</p></article></div></div></section>
+
+<section class="band soft" id="metodo"><div class="wrap"><h2>¿Tenés una idea de negocio? Son siete etapas</h2>
+<p class="lead" style="margin:16px 0 0;max-width:42em">Contestás preguntas, frenás cuando querés y seguís otro día. Al final te llevás un informe en Word con lo que ya sabés, lo que estás suponiendo y lo que falta averiguar.</p>
+<ol class="path"><li>Entrevista</li><li>Relevamiento</li><li>Diagnóstico</li><li>Aplicación</li><li>Validación</li><li>Entregable</li><li>Seguimiento</li></ol></div></section>
+
+<section class="band" id="docentes"><div class="wrap show">
+<div class="text"><h2>Si das el curso, la última palabra es tuya</h2>
+<p>CACHO arma el borrador de un cuestionario o de un caso, con la frase del texto que respalda cada respuesta. Lo corregís como quieras. Tus alumnos lo ven recién cuando lo publicás.</p>
 <p>También ves qué preguntaron y el material no contestó, y en qué tema le cuesta más a cada uno. A quien practicó lo suficiente le podés emitir una constancia.</p></div>
-<div class="sample"><header>¿Avanzo, ajusto o descarto? <span class="chip amber">Borrador</span></header><div class="in">
+<div class="box"><header>¿Avanzo, ajusto o descarto? <span class="chip amber">Borrador</span></header>
 <p><b>Las entrevistas confirman el problema, pero nadie acepta el precio. ¿Qué corresponde?</b></p>
 <ul class="opts"><li>Descartar el negocio</li><li class="ok">Ajustar y volver a probar</li><li>Avanzar, porque el problema existe</li></ul>
-<blockquote><b>Cómo decidir</b><br>«Ajustar corresponde cuando el problema es real pero falla el segmento, el precio o el canal.»</blockquote></div></div></div>
+<blockquote><b>Cómo decidir</b><br>«Ajustar corresponde cuando el problema es real pero falla el segmento, el precio o el canal.»</blockquote></div>
 </div></section>
+
 <section class="band dark" id="datos"><div class="wrap"><h2>Qué pasa con tus datos</h2><div class="pair">
-<p class="lead">Cada alumno ve el material de sus cursos y cada empresa ve sólo lo suyo. En «Mis datos» podés bajar lo que guardamos de vos, o borrarlo.</p>
-<p class="lead">Para armar la respuesta, tu pregunta y las partes del material que hacen falta van a Anthropic, la empresa de la IA. Si preguntás por tu empresa, también van sus números y su plan. El archivo de ventas se lee y no se guarda.</p></div></div></section>
-<section class="band" id="preguntas"><div class="wrap"><h2>Preguntas que nos harías</h2><div class="faq">
+<p>Cada alumno ve el material de sus cursos y cada empresa ve sólo lo suyo. En «Mis datos» podés bajar lo que guardamos de vos, o borrarlo. El archivo de ventas se lee y no se guarda: queda sólo el resumen que aceptás.</p>
+<p>Para armar la respuesta, tu pregunta y las partes del material que hacen falta van a Anthropic, la empresa de la IA. Si preguntás por tu empresa, también van sus números, el resumen de ventas y su plan.</p></div></div></section>
+
+<section class="band" id="preguntas"><div class="wrap ask"><h2>Preguntas que nos harías</h2><div class="faq">
 <details open><summary>¿En qué cambia de usar un chat de IA cualquiera?</summary><p>CACHO busca primero en el material de tu curso y te muestra la parte que usó, así la podés revisar. Conoce los números que cargaste y se acuerda de lo que ya probaste. Y el profesor decide qué material entra y qué actividades se publican.</p></details>
 <details><summary>¿Se puede equivocar?</summary><p>Sí. Por eso la fuente queda al lado de la respuesta. Para una decisión importante, leela entera y consultalo con tu docente o con un profesional.</p></details>
-<details><summary>¿Reemplaza a mi contador o a un consultor?</summary><p>No. Te ayuda a llegar con las cuentas hechas y mejores preguntas. Antes de bajar precios, endeudarte o cambiar el equipo, te avisa qué mirar.</p></details>
+<details><summary>¿Reemplaza a mi contador o a un consultor?</summary><p>No. Te ayuda a llegar con las cuentas hechas y mejores preguntas.</p></details>
 <details><summary>¿Tengo que cargar todo a mano?</summary><p>Las ventas las podés subir en un Excel o CSV. Los costos, los pagos y lo que tenés en caja los cargás vos. Todavía no se conecta solo con tu sistema de facturación.</p></details>
 <details><summary>¿Funciona por WhatsApp?</summary><p>Todavía no. En el prototipo hay una simulación para ver cómo sería, y no manda mensajes.</p></details>
 <details><summary>¿Qué pasa si el material no dice nada del tema?</summary><p>Te avisa que no tiene con qué contestar. Esa pregunta le queda al profesor, sin tu nombre, para que sepa qué falta en el curso.</p></details>
@@ -212,6 +207,20 @@ details.card>summary{font:700 16px var(--head);color:var(--ink)}
 <details><summary>¿Ya lo puedo usar?</summary><p>Todavía no. Es un prototipo y sólo entran las personas invitadas.</p></details>
 </div></div></section>
 </main>
-<footer class="foot"><div class="wrap">CACHO, el consultor inteligente de MATERIABIZ. Es un prototipo y todavía no está abierto al público.</div></footer>
+<footer class="foot"><div class="wrap"><img src="logo.webp" alt="CACHO, el consultor inteligente de MATERIABIZ" width="221" height="74" loading="lazy"><span>Es un prototipo y todavía no está abierto al público.</span></div></footer>
+<script>
+// The example above: one invented product, worked out on this page. Nothing is stored or sent.
+const $ = id => document.getElementById(id), num = n => Math.round(n).toLocaleString("es-AR"), sign = n => (n > 0 ? "+" : "") + n + "%";
+const PRICE = 12000, COST = 7440, UNITS = 1500, TODAY = (PRICE - COST) * UNITS;
+function work() {
+  const p = +$("p").value, q = +$("q").value, price = PRICE * (100 + p) / 100, units = UNITS * (100 + q) / 100;
+  const margin = price - COST, after = margin * units, gap = Math.round(after - TODAY), need = Math.ceil(TODAY / margin), room = Math.round((need / UNITS - 1) * 100);
+  $("price").value = `$${num(price)} (${sign(p)})`; $("units").value = `${num(units)} (${sign(q)})`; $("after").textContent = `$${num(after)}`;
+  $("verdict").className = gap < 0 ? "bad" : gap ? "good" : "";
+  $("verdict").textContent = gap ? `${gap > 0 ? "Ganarías" : "Perderías"} $${num(Math.abs(gap))} ${gap > 0 ? "más " : ""}por mes` : "Ganás lo mismo que hoy";
+  $("need").textContent = need === UNITS ? "" : room <= 0 ? `Para ganar lo mismo que hoy alcanza con vender ${num(need)} por mes, ${-room}% menos.` : `Para ganar lo mismo que hoy tenés que vender ${num(need)} por mes, ${room}% más.`;
+}
+$("p").oninput = $("q").oninput = work; work();
+</script>
 </body>
 </html>
