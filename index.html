@@ -76,6 +76,10 @@ p{margin:0 0 12px}a{color:var(--blue-dark)}
 .swing b{text-align:right}.swing div{position:relative;height:12px;background:linear-gradient(90deg,transparent calc(50% - .5px),#94a3b8 calc(50% - .5px) calc(50% + .5px),transparent calc(50% + .5px))}
 .swing i{position:absolute;top:0;height:100%;width:calc(var(--v)*2%)}.swing .down{right:50%;background:var(--red);border-radius:4px 0 0 4px}.swing .up{left:50%;background:var(--blue);border-radius:0 4px 4px 0}
 
+.box .won{font:800 24px/1.2 var(--head);letter-spacing:-.03em}
+.versus{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums;margin-bottom:14px}.versus th,.versus td{padding:12px 0 12px 10px;text-align:right;border-top:1px solid var(--line)}
+.versus thead th,.versus thead td{border:0;padding-top:0;padding-bottom:8px;font-weight:500;font-size:13.5px;color:var(--muted)}.versus tbody th{text-align:left;padding-left:0;font-weight:400;color:var(--body)}.versus td:last-child{font-weight:700}.hint{color:var(--muted)}
+
 blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-radius:12px;font-size:14.5px}
 .talk{margin:0;padding:0;list-style:none}.talk li{padding:11px 15px;border-radius:14px 14px 14px 4px;background:var(--page);margin:0 40px 10px 0;font-size:15px}
 .talk li.me{background:var(--blue-soft);margin:0 0 10px 40px;border-radius:14px 14px 4px 14px}.talk b{display:block;font-size:13px;color:var(--muted);font-weight:600}
@@ -101,7 +105,7 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 @media(max-width:560px){
  .wrap{padding:0 18px}.top .wrap{height:76px}.brand img{height:48px}.brand{font-size:24px}.lead{font-size:18px}
  .box{padding:18px}.tiles{gap:8px}.tiles div{padding:10px}.tiles dt{font-size:12px;line-height:1.35;min-height:2.7em}.tiles dd{font-size:16.5px;white-space:nowrap}
- .cols,.names{gap:5px}.cols div{font-size:10.5px;letter-spacing:-.03em}.big b{font-size:24px}.talk li{margin-right:20px}.talk li.me{margin-left:20px}
+ .cols,.names{gap:5px}.cols div{font-size:10.5px;letter-spacing:-.03em}.big b{font-size:24px}.versus{font-size:13.5px}.versus th,.versus td{padding-left:6px}.box .won{font-size:21px}.talk li{margin-right:20px}.talk li.me{margin-left:20px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -109,7 +113,7 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <body>
 <header class="top" id="inicio"><div class="wrap">
 <a class="brand" href="#inicio"><img src="mark.webp" alt="" width="48" height="54"><span>CACHO<small>de MATERIABIZ</small></span></a>
-<nav aria-label="Secciones"><a href="#probar">Probá una decisión</a><a href="#ventas">Tus ventas</a><a href="#consultar">Consultas</a><a href="#docentes">Docentes</a><a href="#datos">Tus datos</a><a href="#preguntas">Preguntas</a></nav>
+<nav aria-label="Secciones"><a href="#probar">Probá una decisión</a><a href="#funciono">¿Funcionó?</a><a href="#ventas">Tus ventas</a><a href="#consultar">Consultas</a><a href="#docentes">Docentes</a><a href="#datos">Tus datos</a><a href="#preguntas">Preguntas</a></nav>
 </div></header>
 <main>
 <section class="hero"><div class="wrap">
@@ -128,7 +132,7 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <section class="band" id="probar"><div class="wrap show">
 <div class="text"><h2>¿Subo el precio o hago una promo? Movelo y mirá</h2>
 <p>Cambiás el precio, la cantidad, el costo o un gasto nuevo. CACHO te dice cuánto ganarías, cuánto tenés que vender para no perder y qué pasa con tu caja.</p>
-<p>Si te convence, lo sumás a tu plan. En la fecha que elegís, te pregunta cómo te fue.</p>
+<p>Si te convence, lo sumás a tu plan.</p>
 <p>Este ejemplo funciona. Movelo: no guarda ni manda nada.</p></div>
 <div class="box"><header>Docena de facturas <span class="chip">Ejemplo</span></header>
 <label class="move"><span>Precio <output id="price">$13.200 (+10%)</output></span><input type="range" id="p" min="-30" max="30" step="1" value="10"></label>
@@ -139,7 +143,20 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <p style="margin-top:14px;color:var(--muted);font-size:14px">Costo de cada docena: $7.440. Cuánto cambian las ventas lo ponés vos; es una cuenta, no un pronóstico.</p></div>
 </div></section>
 
-<section class="band soft" id="ventas"><div class="wrap show flip">
+<section class="band soft" id="funciono"><div class="wrap show flip">
+<div class="text"><h2>Y después, mirá si funcionó</h2>
+<p>El día que elegiste, CACHO te pregunta cuánto vendiste. Pone lado a lado lo que tenías antes, lo que calculaste y lo que pasó.</p>
+<p>Con dos decisiones comparadas, también te dice si solés esperar más ventas de las que hacés. Así la próxima cuenta te sale mejor.</p></div>
+<div class="box"><header>Subir los sándwiches de miga a $18.000 <span class="chip">Ejemplo</span></header>
+<p class="won good">Te deja $516.000 más por mes que antes.</p>
+<table class="versus"><thead><tr><td></td><th scope="col">Antes</th><th scope="col">Tu cuenta</th><th scope="col">Real</th></tr></thead><tbody>
+<tr><th scope="row">Precio</th><td>$15.000</td><td>$18.000</td><td>$18.000</td></tr>
+<tr><th scope="row">Docenas por semana</th><td>42</td><td>38</td><td>39</td></tr>
+<tr><th scope="row">Deja por mes</th><td>-$109.500</td><td>$394.000</td><td>$407.000</td></tr></tbody></table>
+<p class="hint">Las ventas también cambian por la época o los feriados. Tomalo como una pista.</p></div>
+</div></section>
+
+<section class="band" id="ventas"><div class="wrap show">
 <div class="text"><h2>¿Vendés más, o sólo está todo más caro?</h2>
 <p>Subís tus ventas en Excel, o el archivo que exporta tu sistema de facturación. Con ocho semanas, CACHO separa cuánto creciste en pesos y cuánto en cantidad.</p>
 <p>También te muestra tus mejores días y qué productos suben o bajan. Si el archivo viene desprolijo, junta los nombres repetidos y te avisa qué renglones dejó afuera.</p>
@@ -152,7 +169,7 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <div class="swing"><span>Tortas</span><div><i class="up" style="--v:23"></i></div><b>+23%</b></div></div>
 </div></section>
 
-<section class="band" id="consultar"><div class="wrap show">
+<section class="band soft" id="consultar"><div class="wrap show flip">
 <div class="text"><h2>Preguntá, y mirá de dónde sale la respuesta</h2>
 <p>CACHO busca en el material de tu curso, mira los números que cargaste y te muestra la parte que usó. Si le falta un dato, te lo pide.</p>
 <p>Antes de bajar precios o endeudarte, te avisa qué mirar primero.</p></div>
@@ -163,26 +180,28 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <blockquote><b>1. Del curso: Caja y capital de trabajo</b><br>«El ciclo […] suma los días de inventario y los días de cobro y resta los días de pago a proveedores.»</blockquote></div>
 </div></section>
 
-<section class="band soft"><div class="wrap show flip">
-<div class="text"><h2>Decidiste algo. CACHO te pregunta cómo te fue</h2>
-<p>Anotás el paso, el número que vas a mirar y la fecha. Lo que contestás queda guardado y lo tiene en cuenta la próxima vez que te aconseja.</p>
-<p>Hoy te lo pregunta dentro de CACHO, y podés agendar la fecha en tu calendario. Por WhatsApp todavía es una simulación.</p></div>
+<section class="band"><div class="wrap show">
+<div class="text"><h2>Te lo pregunta donde ya estás</h2>
+<p>La idea es que contestes por WhatsApp, en dos mensajes. Por ahora es una simulación: hoy te lo pregunta dentro de CACHO, y podés agendar la fecha en tu calendario.</p>
+<p>Lo que contestás queda guardado, y CACHO lo tiene en cuenta la próxima vez que te aconseja.</p></div>
 <div class="box"><header>Así sería por WhatsApp <span class="chip amber">Simulación</span></header><ul class="talk">
 <li><b>CACHO</b>Hoy tocaba revisar esto: «Subir el precio de los sándwiches de miga a $18.000 la docena». ¿Lo hiciste?</li>
-<li class="me"><b>Vos</b>Sí. Vendí 39 docenas, antes 42.</li>
-<li><b>CACHO</b>Vendiste un poco menos, pero ahora cada docena te deja $2.400. Antes perdías $600.</li></ul></div>
+<li class="me"><b>Vos</b>Lo hice</li>
+<li><b>CACHO</b>¡Bien! ¿Cuántas vendiste por semana? Antes eran 42.</li>
+<li class="me"><b>Vos</b>39 docenas</li>
+<li><b>CACHO</b>Te deja $516.000 más por mes que antes. Salió casi como lo habías calculado.</li></ul></div>
 </div></section>
 
-<section class="band"><div class="wrap"><h2>También te sirve para</h2><div class="three">
+<section class="band soft"><div class="wrap"><h2>También te sirve para</h2><div class="three">
 <article><h3>Llevarle un informe al contador</h3><p>Una página con tu caja, tus productos, tus ventas y lo que decidiste. La imprimís o la guardás en PDF. No la escribe la IA.</p></article>
 <article><h3>Saber por dónde empezar</h3><p>Quince preguntas sobre clientes, números, caja, operación, y datos e IA. Te da un puntaje por área y tres cosas para ordenar primero.</p></article>
 <article><h3>Practicar una charla difícil</h3><p>Diego vende más que nunca y no llega a pagar los sueldos. Entrevistalo, escribiendo o hablando, y al final mirá qué te faltó preguntar.</p></article></div></div></section>
 
-<section class="band soft" id="metodo"><div class="wrap"><h2>¿Tenés una idea de negocio? Son siete etapas</h2>
+<section class="band" id="metodo"><div class="wrap"><h2>¿Tenés una idea de negocio? Son siete etapas</h2>
 <p class="lead" style="margin:16px 0 0;max-width:42em">Contestás preguntas, frenás cuando querés y seguís otro día. Al final te llevás un informe en Word con lo que ya sabés, lo que estás suponiendo y lo que falta averiguar.</p>
 <ol class="path"><li>Entrevista</li><li>Relevamiento</li><li>Diagnóstico</li><li>Aplicación</li><li>Validación</li><li>Entregable</li><li>Seguimiento</li></ol></div></section>
 
-<section class="band" id="docentes"><div class="wrap show">
+<section class="band soft" id="docentes"><div class="wrap show flip">
 <div class="text"><h2>Si das el curso, la última palabra es tuya</h2>
 <p>CACHO arma el borrador de un cuestionario o de un caso, con la frase del texto que respalda cada respuesta. Lo corregís como quieras. Tus alumnos lo ven recién cuando lo publicás.</p>
 <p>También ves qué preguntaron y el material no contestó, y en qué tema le cuesta más a cada uno. A quien practicó lo suficiente le podés emitir una constancia.</p></div>
