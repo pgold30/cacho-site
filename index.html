@@ -119,7 +119,7 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <body>
 <header class="top" id="inicio"><div class="wrap">
 <a class="brand" href="#inicio"><img src="mark.webp" alt="" width="48" height="54"><span>CACHO<small>de MATERIABIZ</small></span></a>
-<nav aria-label="Secciones"><a href="#probar">Probá una decisión</a><a href="#funciono">¿Funcionó?</a><a href="#ventas">Tus ventas</a><a href="#consultar">Consultas</a><a href="#repasar">Repasar</a><a href="#docentes">Docentes</a><a href="#datos">Tus datos</a><a href="#preguntas">Preguntas</a></nav>
+<nav aria-label="Secciones"><a href="#probar">Probá una decisión</a><a href="#precios">Precios</a><a href="#funciono">¿Funcionó?</a><a href="#ventas">Tus ventas</a><a href="#consultar">Consultas</a><a href="#repasar">Repasar</a><a href="#docentes">Docentes</a><a href="#datos">Tus datos</a><a href="#preguntas">Preguntas</a></nav>
 </div></header>
 <main>
 <section class="hero"><div class="wrap">
@@ -149,7 +149,21 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <p style="margin-top:14px;color:var(--muted);font-size:14px">Costo de cada docena: $7.440. Cuánto cambian las ventas lo ponés vos; es una cuenta, no un pronóstico.</p></div>
 </div></section>
 
-<section class="band soft" id="funciono"><div class="wrap show flip">
+<section class="band soft" id="precios"><div class="wrap show flip">
+<div class="text"><h2>¿Te subieron los costos? Armá la lista nueva</h2>
+<p>Ponés cuánto aumentó tu proveedor. CACHO te da un precio para cada producto y te dice cuánto perdés por mes si no cambiás nada.</p>
+<p>Corregís el que quieras y copiás la lista para mandarla por WhatsApp. También podés escribirle «me subió la harina 20%» y te contesta con los precios.</p></div>
+<div class="box"><header>Lista de una panadería <span class="chip">Ejemplo</span></header>
+<label class="move"><span>Subieron los costos <output id="rise">20%</output></span><input type="range" id="up" min="1" max="60" step="1" value="20"></label>
+<p class="won bad" id="lost" aria-live="polite">Si no cambiás los precios, ganás $3.900.000 menos por mes.</p>
+<table class="versus"><thead><tr><td></td><th scope="col">Hoy</th><th scope="col">Precio nuevo</th></tr></thead><tbody id="list">
+<tr><th scope="row">Docena de facturas</th><td>$12.000</td><td>$14.400</td></tr>
+<tr><th scope="row">Pan (kilo)</th><td>$3.500</td><td>$4.200</td></tr>
+<tr><th scope="row">Torta por encargo</th><td>$38.000</td><td>$45.600</td></tr></tbody></table>
+<p class="hint">Mantiene el margen de cada producto y redondea para arriba. No guarda ni manda nada.</p></div>
+</div></section>
+
+<section class="band" id="funciono"><div class="wrap show">
 <div class="text"><h2>Y después, mirá si funcionó</h2>
 <p>El día que elegiste, CACHO te pregunta cuánto vendiste. Pone lado a lado lo que tenías antes, lo que calculaste y lo que pasó.</p>
 <p>Con dos decisiones comparadas, también te dice si solés esperar más ventas de las que hacés. Así la próxima cuenta te sale mejor.</p></div>
@@ -162,7 +176,7 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <p class="hint">Las ventas también cambian por la época o los feriados. Tomalo como una pista.</p></div>
 </div></section>
 
-<section class="band" id="ventas"><div class="wrap show">
+<section class="band soft" id="ventas"><div class="wrap show flip">
 <div class="text"><h2>¿Vendés más, o sólo está todo más caro?</h2>
 <p>Subís tus ventas en Excel, o el archivo que exporta tu sistema de facturación. Con ocho semanas, CACHO separa cuánto creciste en pesos y cuánto en cantidad.</p>
 <p>También te muestra tus mejores días y qué productos suben o bajan. Si el archivo viene desprolijo, junta los nombres repetidos y te avisa qué renglones dejó afuera.</p>
@@ -175,7 +189,7 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <div class="swing"><span>Tortas</span><div><i class="up" style="--v:23"></i></div><b>+23%</b></div></div>
 </div></section>
 
-<section class="band soft" id="consultar"><div class="wrap show flip">
+<section class="band" id="consultar"><div class="wrap show">
 <div class="text"><h2>Preguntá, y mirá de dónde sale la respuesta</h2>
 <p>CACHO busca en el material de tu curso, mira los números que cargaste y te muestra la parte que usó. Si le falta un dato, te lo pide.</p>
 <p>Antes de bajar precios o endeudarte, te avisa qué mirar primero.</p></div>
@@ -186,7 +200,7 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <blockquote><b>1. Del curso: Caja y capital de trabajo</b><br>«El ciclo […] suma los días de inventario y los días de cobro y resta los días de pago a proveedores.»</blockquote></div>
 </div></section>
 
-<section class="band"><div class="wrap show">
+<section class="band soft"><div class="wrap show flip">
 <div class="text"><h2>Te lo pregunta donde ya estás</h2>
 <p>La idea es que contestes por WhatsApp, en dos mensajes. Por ahora es una simulación: hoy te lo pregunta dentro de CACHO, y podés agendar la fecha en tu calendario.</p>
 <p>Lo que contestás queda guardado, y CACHO lo tiene en cuenta la próxima vez que te aconseja.</p></div>
@@ -198,7 +212,7 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <li><b>CACHO</b>Te deja $516.000 más por mes que antes. Salió casi como lo habías calculado.</li></ul></div>
 </div></section>
 
-<section class="band soft"><div class="wrap"><h2>También te sirve para</h2><div class="three">
+<section class="band"><div class="wrap"><h2>También te sirve para</h2><div class="three">
 <article><h3>Llevarle un informe al contador</h3><p>Una página con tu caja, tus productos, tus ventas y lo que decidiste. La imprimís o la guardás en PDF. No la escribe la IA.</p></article>
 <article><h3>Saber por dónde empezar</h3><p>Quince preguntas sobre clientes, números, caja, operación, y datos e IA. Te da un puntaje por área y tres cosas para ordenar primero.</p></article>
 <article><h3>Practicar una charla difícil</h3><p>Diego vende más que nunca y no llega a pagar los sueldos. Entrevistalo, escribiendo o hablando, y al final mirá qué te faltó preguntar.</p></article></div></div></section>
@@ -262,6 +276,14 @@ function work() {
   $("need").textContent = need === UNITS ? "" : room <= 0 ? `Para ganar lo mismo que hoy alcanza con vender ${num(need)} por mes, ${-room}% menos.` : `Para ganar lo mismo que hoy tenés que vender ${num(need)} por mes, ${room}% más.`;
 }
 $("p").oninput = $("q").oninput = work; work();
+// The price list: same rule as in the app. Price, cost and monthly units of each invented product.
+const LIST = [[12000, 7440, 1500], [3500, 2950, 2400], [38000, 21000, 60]];
+const nice = n => { const step = n < 1000 ? 10 : n < 10000 ? 50 : n < 50000 ? 100 : 500; return Math.ceil(n / step - 1e-9) * step; };
+$("up").oninput = () => {
+  const up = +$("up").value, lost = LIST.reduce((sum, [, cost, units]) => sum + cost * units * up / 100, 0);
+  $("rise").value = up + "%"; $("lost").textContent = `Si no cambiás los precios, ganás $${num(Math.round(lost / 1000) * 1000)} menos por mes.`;
+  [...$("list").rows].forEach((row, i) => { row.cells[2].textContent = "$" + num(nice(LIST[i][0] * (1 + up / 100))); });
+}; $("up").oninput();
 </script>
 </body>
 </html>
