@@ -18,13 +18,13 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"></noscript>
 <style>
-:root{--ink:#1e293b;--red:#b81d24;--red-dark:#97161c;--blue:#2e75b6;--blue-dark:#22598c;--blue-soft:#eaf2fa;--page:#f3f5f9;--line:#e2e8f0;--muted:#5b6b80;--body:#475569;--green:#116b34;--amber:#9a5b00;--amber-soft:#fff8eb;--lift:0 1px 2px rgba(30,41,59,.05),0 24px 48px -30px rgba(30,41,59,.4);--head:"Plus Jakarta Sans",-apple-system,"Segoe UI",sans-serif}
+:root{--ink:#1e293b;--red:#b81d24;--red-dark:#97161c;--blue:#2e75b6;--blue-dark:#22598c;--blue-soft:#eaf2fa;--page:#f3f5f9;--line:#e2e8f0;--muted:#5b6b80;--body:#475569;--green:#116b34;--amber:#9a5b00;--amber-soft:#fff8eb;--loss:#b3450a;--lift:0 1px 2px rgba(30,41,59,.05),0 24px 48px -30px rgba(30,41,59,.4);--head:"Plus Jakarta Sans",-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-html{scroll-behavior:smooth;scroll-padding-top:96px}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;font:16px/1.6 Inter,-apple-system,"Segoe UI",Roboto,sans-serif;background:#fff;color:var(--ink);-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0;letter-spacing:-.03em;font-weight:800;text-wrap:balance}
-h1{font-size:clamp(36px,4.7vw,56px);line-height:1.05}h2{font-size:clamp(27px,3.2vw,38px)}h3{font-size:18px;letter-spacing:-.02em}
+h1,h2,h3,h4{font-family:var(--head);line-height:1.15;margin:0;letter-spacing:-.03em;font-weight:800;text-wrap:balance}
+h1{font-size:clamp(36px,4.7vw,56px);line-height:1.05}h2,.band h3{font-size:clamp(27px,3.2vw,38px)}h4{font-size:18px;letter-spacing:-.02em}
 p{margin:0 0 12px}a{color:var(--blue-dark)}
 :focus-visible{outline:2px solid var(--blue);outline-offset:3px}
 .wrap{max-width:1160px;margin:0 auto;padding:0 28px}
@@ -37,7 +37,7 @@ p{margin:0 0 12px}a{color:var(--blue-dark)}
 .brand{display:flex;align-items:center;gap:12px;font:800 27px/1 var(--head);color:var(--ink);text-decoration:none}
 .brand img{height:54px;width:auto}.brand small{display:block;font:500 13.5px/1.2 Inter,sans-serif;color:var(--muted);margin-top:4px}
 .top nav{display:flex;gap:24px;flex:1;justify-content:flex-end;white-space:nowrap}
-.top nav a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;padding:8px 0}.top nav a:hover{color:var(--red)}
+.top nav a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;padding:8px 0}.top nav a:hover{color:var(--red)}.menu{display:none;margin-left:auto;font:600 15px/1.3 Inter,sans-serif;border:1px solid #cbd5e1;background:#fff;color:var(--ink);border-radius:10px;padding:11px 16px;cursor:pointer}
 
 .hero{background:var(--page);border-bottom:1px solid var(--line)}
 .hero .wrap{display:grid;grid-template-columns:1fr 1.08fr;gap:60px;align-items:center;padding-top:72px;padding-bottom:80px}
@@ -47,7 +47,7 @@ p{margin:0 0 12px}a{color:var(--blue-dark)}
 .box p{font-size:15px}.box>:last-child{margin-bottom:0}
 .chip{flex:none;font:600 12.5px/1.4 Inter,sans-serif;padding:3px 10px;border-radius:7px;background:#eef2f6;color:#475569}
 .chip.amber{background:var(--amber-soft);color:var(--amber)}.chip.blue{background:var(--blue-soft);color:var(--blue-dark)}
-.bad{color:var(--red-dark)}.good{color:var(--green)}
+.bad{color:var(--loss)}.good{color:var(--green)}
 .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 22px}
 .tiles div{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
 .tiles dt{font-size:13px;color:var(--muted)}.tiles dd{margin:2px 0 0;font:800 21px/1.2 var(--head);letter-spacing:-.03em}
@@ -57,10 +57,10 @@ p{margin:0 0 12px}a{color:var(--blue-dark)}
 .names{display:grid;grid-template-columns:repeat(8,1fr);gap:12px;text-align:center;font-size:12.5px;color:var(--muted);margin:6px 0 18px}
 .note{border-top:1px solid var(--line);padding-top:14px}
 
-.band{padding:92px 0}.band.soft{background:var(--page);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.band{padding:72px 0}.band.soft{background:var(--page);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .show{display:grid;grid-template-columns:1fr 1.12fr;gap:64px;align-items:center}
 .show.flip>div:first-child{order:2}.show.flip{grid-template-columns:1.12fr 1fr}
-.show h2{margin-bottom:16px}.text p{color:var(--body);font-size:17px;max-width:33em}
+.show h3{margin-bottom:16px}.text p{color:var(--body);font-size:17px;max-width:33em}
 
 .move{display:block;margin-bottom:18px;font-weight:600;font-size:15px}
 .move span{display:flex;justify-content:space-between;gap:12px}
@@ -75,7 +75,7 @@ p{margin:0 0 12px}a{color:var(--blue-dark)}
 .big b{display:block;font:800 29px/1.15 var(--head);letter-spacing:-.03em}.big span{font-size:14.5px;color:var(--body)}
 .swing{display:grid;grid-template-columns:minmax(0,1.1fr) 1.3fr 48px;gap:14px;align-items:center;padding:11px 0;border-top:1px solid var(--line);font-size:15px}
 .swing b{text-align:right}.swing div{position:relative;height:12px;background:linear-gradient(90deg,transparent calc(50% - .5px),#94a3b8 calc(50% - .5px) calc(50% + .5px),transparent calc(50% + .5px))}
-.swing i{position:absolute;top:0;height:100%;width:calc(var(--v)*2%)}.swing .down{right:50%;background:var(--red);border-radius:4px 0 0 4px}.swing .up{left:50%;background:var(--blue);border-radius:0 4px 4px 0}
+.swing i{position:absolute;top:0;height:100%;width:calc(var(--v)*2%)}.swing .down{right:50%;background:var(--loss);border-radius:4px 0 0 4px}.swing .up{left:50%;background:var(--blue);border-radius:0 4px 4px 0}
 
 .box .won{font:800 24px/1.2 var(--head);letter-spacing:-.03em}
 .versus{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums;margin-bottom:14px}.versus th,.versus td{padding:12px 0 12px 10px;text-align:right;border-top:1px solid var(--line)}
@@ -91,7 +91,7 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 .grades{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.grades .btn{font-size:15px;padding:12px 8px}.grades .btn[aria-pressed=true]{border-color:var(--blue);background:var(--blue-soft)}#back{margin-top:16px}
 
 .three{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
-.three article{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}.three h3{margin-bottom:10px}.three p{color:var(--body);margin:0}
+.three article{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}.three h4,.solo h4{margin-bottom:10px}.three p{color:var(--body);margin:0}
 .path{display:grid;grid-template-columns:repeat(7,1fr);margin:40px 0 0;padding:0;list-style:none;border-top:2px solid var(--ink)}
 .path li{padding:16px 10px 0 0;font:700 15px var(--head);position:relative}
 .path li::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--red)}
@@ -100,17 +100,27 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 .faq summary{font:700 18px var(--head);cursor:pointer;padding:18px 0}.faq p{color:var(--body);margin:0 0 20px}
 .foot{padding:34px 0;border-top:1px solid var(--line);font-size:14.5px;color:var(--muted)}.foot .wrap{display:flex;align-items:center;gap:24px;flex-wrap:wrap}.foot img{height:74px;width:auto}
 
-@media(max-width:1130px){.top nav{gap:15px}.top nav a{font-size:14px}}
-@media(max-width:1000px){.top nav{display:none}}
+
+.chapter{background:var(--ink);color:#fff;padding:44px 0}.chapter .wrap{display:grid;grid-template-columns:1fr 1.5fr;gap:18px 64px;align-items:center}.chapter h2{font-size:clamp(44px,6vw,72px);line-height:1}.chapter p{color:#cbd5e1;font-size:19px;max-width:38em;margin:0 0 18px}
+.jump{display:flex;flex-wrap:wrap;gap:8px}.jump a{color:#fff;text-decoration:none;font-size:15px;font-weight:500;border:1px solid #64748b;border-radius:10px;padding:10px 15px}.jump a:hover{background:#fff;border-color:#fff;color:var(--ink)}.chapter :focus-visible{outline-color:#fff}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:40px}.tabs button{font:600 16px/1.3 Inter,sans-serif;border:1px solid #cbd5e1;background:#fff;color:var(--ink);border-radius:10px;padding:13px 20px;cursor:pointer}.tabs button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}.pane+.pane{margin-top:64px}.tabbed .pane+.pane{margin-top:0}.tabbed .pane{scroll-margin-top:160px}
+.three.two{grid-template-columns:1fr 1fr}.solo{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;margin-top:44px}.solo p{color:var(--body);margin:0;max-width:52em}
+.star h3{font-size:clamp(32px,4.6vw,54px);line-height:1.08;max-width:17em;margin-bottom:36px}.star .box{padding:32px}.star .won{font-size:clamp(25px,3.4vw,40px);line-height:1.12;margin-bottom:22px;text-wrap:balance}.star .big{margin:0}.star .big b{font-size:34px}.halves{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}.halves .hint{margin:0}
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:32px}.notes p{color:var(--body);margin:0}
+.weeks{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:0 0 22px;padding:0;list-style:none}.weeks li{border:1px solid var(--line);border-radius:18px;padding:26px}.weeks b{font-size:14.5px;font-weight:600;color:var(--muted)}.band .weeks h3{font-size:24px;margin:6px 0 10px}.weeks p{color:var(--body);margin:0}
+.soft .pair p{color:var(--body);font-size:17px}
+@media(max-width:760px){
+ .menu{display:block}.top nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--lift);padding:8px 18px 16px;flex-direction:column;gap:0}.top nav.open{display:flex}.top nav a{font-size:17px;padding:13px 0;border-top:1px solid var(--line)}.top nav a:first-child{border:0}
+}
 @media(max-width:900px){
  .hero .wrap,.show,.show.flip{grid-template-columns:minmax(0,1fr);gap:32px}.show.flip>div:first-child{order:0}
- .three,.pair,.ask{grid-template-columns:minmax(0,1fr)}.ask{gap:22px}.pair{gap:4px}.band{padding:60px 0}
+ .three,.three.two,.pair,.ask,.halves,.notes,.weeks{grid-template-columns:minmax(0,1fr)}.halves{gap:26px}.notes{gap:14px}.weeks{gap:12px}.chapter{padding:36px 0}.chapter .wrap{grid-template-columns:minmax(0,1fr)}.tabs{margin-bottom:28px}.ask{gap:22px}.pair{gap:4px}.band{padding:60px 0}
  .hero .wrap{padding-top:44px;padding-bottom:52px}
- .path{grid-template-columns:1fr;border-top:0;border-left:2px solid var(--ink);margin-left:6px}.path li{padding:0 0 16px 20px}.path li::before{left:-7px;top:6px}
+ .path{grid-template-columns:1fr 1fr;gap:10px 16px;border-top:0;margin-top:24px}.path li{padding:0 0 0 20px}.path li::before{top:6px}
 }
 @media(max-width:560px){
  .wrap{padding:0 18px}.top .wrap{height:76px}.brand img{height:48px}.brand{font-size:24px}.lead{font-size:18px}
- .box{padding:18px}.tiles{gap:8px}.tiles div{padding:10px}.tiles dt{font-size:12px;line-height:1.35;min-height:2.7em}.tiles dd{font-size:16.5px;white-space:nowrap}
+ .box,.star .box{padding:18px}.star .big b{font-size:24px}.chapter p{font-size:17.5px}.band{padding:40px 0}html{scroll-padding-top:76px}.show,.show.flip{gap:24px}.text p{font-size:16px}.weeks li,.solo,.three article{padding:20px}.tabs button{font-size:15px;padding:11px 14px}.jump a{padding:9px 13px}.acts .btn{flex:1;text-align:center;white-space:nowrap;padding:14px 12px}.tiles{gap:8px}.tiles div{padding:10px}.tiles dt{font-size:12px;line-height:1.35;min-height:2.7em}.tiles dd{font-size:16.5px;white-space:nowrap}
  .cols,.names{gap:5px}.cols div{font-size:10.5px;letter-spacing:-.03em}.big b{font-size:24px}.versus{font-size:13.5px}.versus th,.versus td{padding-left:6px}.box .won{font-size:21px}.talk li{margin-right:20px}.talk li.me{margin-left:20px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
@@ -119,13 +129,14 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <body>
 <header class="top" id="inicio"><div class="wrap">
 <a class="brand" href="#inicio"><img src="mark.webp" alt="" width="48" height="54"><span>CACHO<small>de MATERIABIZ</small></span></a>
-<nav aria-label="Secciones"><a href="#probar">Probá una decisión</a><a href="#funciono">¿Funcionó?</a><a href="#ventas">Tus ventas</a><a href="#consultar">Consultas</a><a href="#repasar">Repasar</a><a href="#docentes">Docentes</a><a href="#resultados">Resultados</a><a href="#datos">Tus datos</a><a href="#preguntas">Preguntas</a></nav>
+<button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menú</button>
+<nav id="nav" aria-label="Secciones"><a href="#decidi">Decidí</a><a href="#aprende">Aprendé</a><a href="#ensena">Enseñá</a><a href="#piloto">Un piloto</a><a href="#datos">Tus datos</a><a href="#preguntas">Preguntas</a></nav>
 </div></header>
 <main>
 <section class="hero"><div class="wrap">
 <div><h1>Antes de decidir en tu empresa, preguntale a CACHO.</h1>
 <p class="lead">Te muestra cómo viene tu caja, te deja probar una decisión antes de tomarla y te contesta con los cursos de MATERIABIZ y tus números.</p>
-<div class="acts"><a class="btn primary" href="#probar">Probar una decisión</a><a class="btn" href="#consultar">Ver una consulta</a></div></div>
+<div class="acts"><a class="btn primary" href="#decidi">Tengo una empresa</a><a class="btn" href="#ensena">Doy un curso</a></div></div>
 <div class="box"><header>Una panadería inventada <span class="chip">Ejemplo</span></header>
 <dl class="tiles"><div><dt>Plata en caja</dt><dd>$2,5 M</dd></div><div><dt>Semana más justa</dt><dd>$400 mil</dd></div><div><dt>Le queda por mes</dt><dd>$3,9 M</dd></div></dl>
 <div class="cols" role="img" aria-label="Caja de las próximas ocho semanas, en millones de pesos: 3; 3,5; 0,4; 0,9; 2,3; 1,3; 1,8 y 2,3.">
@@ -135,8 +146,10 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <p class="note"><b>Para mirar hoy:</b> si cobra 10% menos, se queda sin plata en la semana 3, la del aguinaldo.</p></div>
 </div></section>
 
+<section class="chapter" id="decidi"><div class="wrap"><h2>Decidí</h2><div><p>Para quien tiene una empresa. Probá el cambio en los números antes de hacerlo, y después mirá si funcionó.</p><div class="jump"><a href="#probar">Probar una decisión</a><a href="#funciono">¿Funcionó?</a><a href="#consultar">Preguntar</a><a href="#precios">Precios nuevos</a><a href="#ventas">Tus ventas</a><a href="#whatsapp">WhatsApp</a></div></div></div></section>
+
 <section class="band" id="probar"><div class="wrap show">
-<div class="text"><h2>¿Subo el precio o hago una promo? Movelo y mirá</h2>
+<div class="text"><h3>¿Subo el precio o hago una promo? Movelo y mirá</h3>
 <p>Cambiás el precio, la cantidad, el costo o un gasto nuevo. CACHO te dice cuánto ganarías, cuánto tenés que vender para no perder y qué pasa con tu caja.</p>
 <p>Si te convence, lo sumás a tu plan.</p>
 <p>Este ejemplo funciona. Movelo: no guarda ni manda nada.</p></div>
@@ -149,22 +162,8 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <p style="margin-top:14px;color:var(--muted);font-size:14px">Costo de cada docena: $7.440. Cuánto cambian las ventas lo ponés vos; es una cuenta, no un pronóstico.</p></div>
 </div></section>
 
-<section class="band soft" id="precios"><div class="wrap show flip">
-<div class="text"><h2>¿Te subieron los costos? Armá la lista nueva</h2>
-<p>Ponés cuánto aumentó tu proveedor. CACHO te da un precio para cada producto y te dice cuánto perdés por mes si no cambiás nada.</p>
-<p>Corregís el que quieras y copiás la lista para mandarla por WhatsApp. También podés escribirle «me subió la harina 20%» y te contesta con los precios.</p></div>
-<div class="box"><header>Lista de una panadería <span class="chip">Ejemplo</span></header>
-<label class="move"><span>Subieron los costos <output id="rise">20%</output></span><input type="range" id="up" min="1" max="60" step="1" value="20"></label>
-<p class="won bad" id="lost" aria-live="polite">Si no cambiás los precios, ganás $3.900.000 menos por mes.</p>
-<table class="versus"><thead><tr><td></td><th scope="col">Hoy</th><th scope="col">Precio nuevo</th></tr></thead><tbody id="list">
-<tr><th scope="row">Docena de facturas</th><td>$12.000</td><td>$14.400</td></tr>
-<tr><th scope="row">Pan (kilo)</th><td>$3.500</td><td>$4.200</td></tr>
-<tr><th scope="row">Torta por encargo</th><td>$38.000</td><td>$45.600</td></tr></tbody></table>
-<p class="hint">Mantiene el margen de cada producto y redondea para arriba. No guarda ni manda nada.</p></div>
-</div></section>
-
-<section class="band" id="funciono"><div class="wrap show">
-<div class="text"><h2>Y después, mirá si funcionó</h2>
+<section class="band soft" id="funciono"><div class="wrap show flip">
+<div class="text"><h3>Y después, mirá si funcionó</h3>
 <p>El día que elegiste, CACHO te pregunta cuánto vendiste. Pone lado a lado lo que tenías antes, lo que calculaste y lo que pasó.</p>
 <p>Con dos decisiones comparadas, también te dice si solés esperar más ventas de las que hacés. Así la próxima cuenta te sale mejor.</p></div>
 <div class="box"><header>Subir los sándwiches de miga a $18.000 <span class="chip">Ejemplo</span></header>
@@ -176,21 +175,8 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <p class="hint">Las ventas también cambian por la época o los feriados. Tomalo como una pista.</p></div>
 </div></section>
 
-<section class="band soft" id="ventas"><div class="wrap show flip">
-<div class="text"><h2>¿Vendés más, o sólo está todo más caro?</h2>
-<p>Subís tus ventas en Excel, o el archivo que exporta tu sistema de facturación. Con ocho semanas, CACHO separa cuánto creciste en pesos y cuánto en cantidad.</p>
-<p>También te muestra tus mejores días y qué productos suben o bajan. Si el archivo viene desprolijo, junta los nombres repetidos y te avisa qué renglones dejó afuera.</p>
-<p>Las cuentas las hace el sistema, no la IA.</p></div>
-<div class="box"><header>Últimas cuatro semanas <span class="chip">Ejemplo</span></header>
-<div class="big"><div><b>+3%</b><span>en pesos</span></div><div><b class="bad">-7%</b><span>en cantidad</span></div></div>
-<p>Entra más plata porque subieron los precios, no porque se venda más.</p>
-<div class="swing"><span>Sándwiches de miga</span><div><i class="down" style="--v:17"></i></div><b>-17%</b></div>
-<div class="swing"><span>Facturas</span><div><i class="down" style="--v:10"></i></div><b>-10%</b></div>
-<div class="swing"><span>Tortas</span><div><i class="up" style="--v:23"></i></div><b>+23%</b></div></div>
-</div></section>
-
 <section class="band" id="consultar"><div class="wrap show">
-<div class="text"><h2>Preguntá, y mirá de dónde sale la respuesta</h2>
+<div class="text"><h3>Preguntá, y mirá de dónde sale la respuesta</h3>
 <p>CACHO busca en el material de tu curso, mira los números que cargaste y te muestra la parte que usó. Si le falta un dato, te lo pide.</p>
 <p>Antes de bajar precios o endeudarte, te avisa qué mirar primero.</p></div>
 <div class="box"><header>¿Me conviene sacar un préstamo para pagar el aguinaldo? <span class="chip">Ejemplo</span></header>
@@ -200,8 +186,34 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <blockquote><b>1. Del curso: Caja y capital de trabajo</b><br>«El ciclo […] suma los días de inventario y los días de cobro y resta los días de pago a proveedores.»</blockquote></div>
 </div></section>
 
-<section class="band soft"><div class="wrap show flip">
-<div class="text"><h2>Te lo pregunta donde ya estás</h2>
+<section class="band soft" id="mas"><div class="wrap"><div class="tabs" role="tablist" aria-label="Más para decidir"><button type="button" role="tab" id="t-precios" aria-controls="precios">Te subieron los costos</button><button type="button" role="tab" id="t-ventas" aria-controls="ventas">Mirar tus ventas</button><button type="button" role="tab" id="t-whatsapp" aria-controls="whatsapp">Por WhatsApp</button></div>
+<div class="show flip pane" id="precios" role="tabpanel" aria-labelledby="t-precios">
+<div class="text"><h3>¿Te subieron los costos? Armá la lista nueva</h3>
+<p>Ponés cuánto aumentó tu proveedor. CACHO te da un precio para cada producto y te dice cuánto perdés por mes si no cambiás nada.</p>
+<p>Corregís el que quieras y copiás la lista para mandarla por WhatsApp. También podés escribirle «me subió la harina 20%» y te contesta con los precios.</p></div>
+<div class="box"><header>Lista de una panadería <span class="chip">Ejemplo</span></header>
+<label class="move"><span>Subieron los costos <output id="rise">20%</output></span><input type="range" id="up" min="1" max="60" step="1" value="20"></label>
+<p class="won bad" id="lost" aria-live="polite">Si no cambiás los precios, ganás $3.900.000 menos por mes.</p>
+<table class="versus"><thead><tr><td></td><th scope="col">Hoy</th><th scope="col">Precio nuevo</th></tr></thead><tbody id="list">
+<tr><th scope="row">Docena de facturas</th><td>$12.000</td><td>$14.400</td></tr>
+<tr><th scope="row">Pan (kilo)</th><td>$3.500</td><td>$4.200</td></tr>
+<tr><th scope="row">Torta por encargo</th><td>$38.000</td><td>$45.600</td></tr></tbody></table>
+<p class="hint">Mantiene el margen de cada producto y redondea para arriba. No guarda ni manda nada.</p></div>
+</div>
+<div class="show flip pane" id="ventas" role="tabpanel" aria-labelledby="t-ventas">
+<div class="text"><h3>¿Vendés más, o sólo está todo más caro?</h3>
+<p>Subís tus ventas en Excel, o el archivo que exporta tu sistema de facturación. Con ocho semanas, CACHO separa cuánto creciste en pesos y cuánto en cantidad.</p>
+<p>También te muestra tus mejores días y qué productos suben o bajan. Si el archivo viene desprolijo, junta los nombres repetidos y te avisa qué renglones dejó afuera.</p>
+<p>Las cuentas las hace el sistema, no la IA.</p></div>
+<div class="box"><header>Últimas cuatro semanas <span class="chip">Ejemplo</span></header>
+<div class="big"><div><b>+3%</b><span>en pesos</span></div><div><b class="bad">-7%</b><span>en cantidad</span></div></div>
+<p>Entra más plata porque subieron los precios, no porque se venda más.</p>
+<div class="swing"><span>Sándwiches de miga</span><div><i class="down" style="--v:17"></i></div><b>-17%</b></div>
+<div class="swing"><span>Facturas</span><div><i class="down" style="--v:10"></i></div><b>-10%</b></div>
+<div class="swing"><span>Tortas</span><div><i class="up" style="--v:23"></i></div><b>+23%</b></div></div>
+</div>
+<div class="show flip pane" id="whatsapp" role="tabpanel" aria-labelledby="t-whatsapp">
+<div class="text"><h3>Te lo pregunta donde ya estás</h3>
 <p>La idea es que contestes por WhatsApp, en dos mensajes. Por ahora es una simulación: hoy te lo pregunta dentro de CACHO, y podés agendar la fecha en tu calendario.</p>
 <p>Lo que contestás queda guardado, y CACHO lo tiene en cuenta la próxima vez que te aconseja.</p></div>
 <div class="box"><header>Así sería por WhatsApp <span class="chip amber">Simulación</span></header><ul class="talk">
@@ -210,19 +222,17 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <li><b>CACHO</b>¡Bien! ¿Cuántas vendiste por semana? Antes eran 42.</li>
 <li class="me"><b>Vos</b>39 docenas</li>
 <li><b>CACHO</b>Te deja $516.000 más por mes que antes. Salió casi como lo habías calculado.</li></ul></div>
-</div></section>
+</div></div></section>
 
-<section class="band"><div class="wrap"><h2>También te sirve para</h2><div class="three">
-<article><h3>Llevarle un informe al contador</h3><p>Una página con tu caja, tus productos, tus ventas y lo que decidiste. La imprimís o la guardás en PDF. No la escribe la IA.</p></article>
-<article><h3>Saber por dónde empezar</h3><p>Quince preguntas sobre clientes, números, caja, operación, y datos e IA. Te da un puntaje por área y tres cosas para ordenar primero.</p></article>
-<article><h3>Practicar una charla difícil</h3><p>Diego vende más que nunca y no llega a pagar los sueldos. Entrevistalo, escribiendo o hablando, y al final mirá qué te faltó preguntar.</p></article></div></div></section>
+<section class="band"><div class="wrap"><h3>También te sirve para</h3><div class="three two">
+<article><h4>Llevarle un informe al contador</h4><p>Una página con tu caja, tus productos, tus ventas y lo que decidiste. La imprimís o la guardás en PDF. No la escribe la IA.</p></article>
+<article><h4>Saber por dónde empezar</h4><p>Quince preguntas sobre clientes, números, caja, operación, y datos e IA. Te da un puntaje por área y tres cosas para ordenar primero.</p></article>
+</div></div></section>
 
-<section class="band" id="metodo"><div class="wrap"><h2>¿Tenés una idea de negocio? Son siete etapas</h2>
-<p class="lead" style="margin:16px 0 0;max-width:42em">Contestás preguntas, frenás cuando querés y seguís otro día. Al final te llevás un informe en Word con lo que ya sabés, lo que estás suponiendo y lo que falta averiguar.</p>
-<ol class="path"><li>Entrevista</li><li>Relevamiento</li><li>Diagnóstico</li><li>Aplicación</li><li>Validación</li><li>Entregable</li><li>Seguimiento</li></ol></div></section>
+<section class="chapter" id="aprende"><div class="wrap"><h2>Aprendé</h2><div><p>Para quien hace un curso. Repasá en unos minutos lo que viste y llevalo a tu idea o a tu empresa.</p><div class="jump"><a href="#repasar">Repasar una clase</a><a href="#metodo">Evaluar una idea</a><a href="#charla">Practicar una charla</a></div></div></div></section>
 
-<section class="band soft" id="repasar"><div class="wrap show">
-<div class="text"><h2>Para que no se te olvide lo que viste en clase</h2>
+<section class="band" id="repasar"><div class="wrap show">
+<div class="text"><h3>Para que no se te olvide lo que viste en clase</h3>
 <p>Elegís una clase y CACHO te propone ocho preguntas cortas. Te quedás con las que te sirven, corregís las que quieras o escribís las tuyas.</p>
 <p>Las que sabés vuelven cada vez más espaciadas. Las que no, al día siguiente. Lleva unos minutos.</p>
 <p>Con las mismas tarjetas podés hacer un cuestionario. Si te equivocás, te muestra qué decía la clase.</p></div>
@@ -235,8 +245,27 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <p class="note" id="back" role="status" hidden></p></div>
 </div></section>
 
-<section class="band" id="docentes"><div class="wrap show flip">
-<div class="text"><h2>Si das el curso, la última palabra es tuya</h2>
+<section class="band soft" id="metodo"><div class="wrap"><h3>¿Tenés una idea de negocio? Son siete etapas</h3>
+<p class="lead" style="margin:16px 0 0;max-width:42em">Contestás preguntas, frenás cuando querés y seguís otro día. Al final te llevás un informe en Word con lo que ya sabés, lo que estás suponiendo y lo que falta averiguar.</p>
+<ol class="path"><li>Entrevista</li><li>Relevamiento</li><li>Diagnóstico</li><li>Aplicación</li><li>Validación</li><li>Entregable</li><li>Seguimiento</li></ol>
+<article class="solo" id="charla"><h4>También podés practicar una charla difícil</h4><p>Diego vende más que nunca y no llega a pagar los sueldos. Entrevistalo, escribiendo o hablando, y al final mirá qué te faltó preguntar.</p></article></div></section>
+
+<section class="chapter" id="ensena"><div class="wrap"><h2>Enseñá</h2><div><p>Para la escuela y sus profesores. Vos decidís qué se publica, y ves qué cambió en las empresas.</p><div class="jump"><a href="#resultados">Resultados del curso</a><a href="#docentes">Actividades</a><a href="#piloto">Un piloto</a></div></div></div></section>
+
+<section class="band star" id="resultados"><div class="wrap">
+<h3>¿Tu curso le sirvió a la empresa? Ahora lo podés ver</h3>
+<div class="box"><header>Resultados del curso <span class="chip">Ejemplo inventado</span></header>
+<div class="halves"><div><p class="won good">8 de 12 empresas ganan más que antes</p>
+<div class="big"><div><b>+$310.000</b><span>por mes, la empresa del medio</span></div><div><b>3</b><span>ganan menos y 1 quedó igual</span></div></div></div>
+<div><table class="versus"><thead><tr><td></td><th scope="col">Compararon</th><th scope="col">Ganan más</th></tr></thead><tbody>
+<tr><th scope="row">Economía unitaria</th><td>7</td><td>5</td></tr>
+<tr><th scope="row">Propuesta de valor</th><td>5</td><td>3</td></tr></tbody></table>
+<p class="hint">Los números los cargan los dueños. Los precios, la época y la competencia también influyen: no prueba que la única causa sea el curso.</p></div></div></div>
+<div class="notes"><p>Un empresario abre una clase, prueba una decisión con sus números y la lleva a la práctica. Después carga cuánto vendió.</p><p>La escuela ve el total: cuántas empresas aplicaron una clase, cuántas ganan más y cuántas ganan menos. También sale un informe para compartir.</p><p>Cada dueño elige si su resultado cuenta. No se ve de quién es, y con menos de cinco empresas no se muestra plata.</p></div>
+</div></section>
+
+<section class="band soft" id="docentes"><div class="wrap show flip">
+<div class="text"><h3>Si das el curso, la última palabra es tuya</h3>
 <p>CACHO arma el borrador de un cuestionario o de un caso, con la frase del texto que respalda cada respuesta. Lo corregís como quieras. Tus alumnos lo ven recién cuando lo publicás.</p>
 <p>También ves qué preguntaron y el material no contestó, y en qué tema le cuesta más a cada uno. A quien practicó lo suficiente le podés emitir una constancia.</p></div>
 <div class="box"><header>¿Avanzo, ajusto o descarto? <span class="chip amber">Borrador</span></header>
@@ -245,21 +274,14 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <blockquote><b>Cómo decidir</b><br>«Ajustar corresponde cuando el problema es real pero falla el segmento, el precio o el canal.»</blockquote></div>
 </div></section>
 
-<section class="band soft" id="resultados"><div class="wrap show">
-<div class="text"><h2>¿Tu curso le sirvió a la empresa? Ahora lo podés ver</h2>
-<p>Un empresario abre una clase, prueba una decisión con sus números y la lleva a la práctica. Después carga cuánto vendió.</p>
-<p>La escuela ve el total: cuántas empresas aplicaron una clase, cuántas ganan más y cuántas ganan menos. También sale un informe para compartir.</p>
-<p>Cada dueño elige si su resultado cuenta. No se ve de quién es, y con menos de cinco empresas no se muestra plata.</p></div>
-<div class="box"><header>Resultados del curso <span class="chip">Ejemplo inventado</span></header>
-<p class="won good">8 de 12 empresas ganan más que antes</p>
-<div class="big"><div><b>+$310.000</b><span>por mes, la empresa del medio</span></div><div><b>3</b><span>ganan menos y 1 quedó igual</span></div></div>
-<table class="versus"><thead><tr><td></td><th scope="col">Compararon</th><th scope="col">Ganan más</th></tr></thead><tbody>
-<tr><th scope="row">Economía unitaria</th><td>7</td><td>5</td></tr>
-<tr><th scope="row">Propuesta de valor</th><td>5</td><td>3</td></tr></tbody></table>
-<p class="hint">Los números los cargan los dueños. Los precios, la época y la competencia también influyen: no prueba que la única causa sea el curso.</p></div>
-</div></section>
+<section class="band" id="piloto"><div class="wrap"><h2>Cómo sería un piloto</h2>
+<p class="lead">Un curso, diez empresas y ocho semanas. Al final, la escuela tiene un informe con lo que pasó, haya salido bien o mal.</p>
+<ol class="weeks"><li><b>Semanas 1 y 2</b><h3>Preparar</h3><p>El profesor elige las clases y revisa el material. Cada dueño carga sus números.</p></li>
+<li><b>Semanas 3 a 6</b><h3>Aplicar</h3><p>Cada empresa prueba una decisión que salió de una clase y la lleva a la práctica.</p></li>
+<li><b>Semanas 7 y 8</b><h3>Comparar</h3><p>Los dueños cargan cuánto vendieron. La escuela ve el total y recibe el informe.</p></li></ol>
+<p class="hint">Es una propuesta. Todavía no empezó ninguno.</p></div></section>
 
-<section class="band dark" id="datos"><div class="wrap"><h2>Qué pasa con tus datos</h2><div class="pair">
+<section class="band soft" id="datos"><div class="wrap"><h2>Qué pasa con tus datos</h2><div class="pair">
 <p>Cada alumno ve el material de sus cursos y cada empresa ve sólo lo suyo. En «Mis datos» podés bajar lo que guardamos de vos, o borrarlo. El archivo de ventas se lee y no se guarda: queda sólo el resumen que aceptás.</p>
 <p>Para armar la respuesta, tu pregunta y las partes del material que hacen falta van a Anthropic, la empresa de la IA. Si preguntás por tu empresa, también van sus números, el resumen de ventas y su plan.</p></div></div></section>
 
@@ -277,6 +299,21 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 </main>
 <footer class="foot"><div class="wrap"><img src="logo.webp" alt="CACHO, el consultor inteligente de MATERIABIZ" width="221" height="74" loading="lazy"><span>Es un prototipo y todavía no está abierto al público.</span></div></footer>
 <script>
+{ // Phone menu. Closes after choosing, with Escape or with a click outside.
+  const menu = document.getElementById("menu"), nav = document.getElementById("nav"), set = open => { nav.classList.toggle("open", open); menu.setAttribute("aria-expanded", open); };
+  menu.onclick = () => set(!nav.classList.contains("open")); nav.onclick = e => { if (e.target.closest("a")) set(false); };
+  document.addEventListener("click", e => { if (!e.target.closest(".top")) set(false); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && nav.classList.contains("open")) { set(false); menu.focus(); } });
+}
+{ // Three examples in one place. Without JavaScript all three are visible; a link to any of them opens its tab.
+  const box = document.getElementById("mas"), tabs = [...box.querySelectorAll("[role=tab]")];
+  const open = tab => tabs.forEach(t => { const on = t === tab; t.setAttribute("aria-selected", on); t.tabIndex = on ? 0 : -1; document.getElementById(t.getAttribute("aria-controls")).hidden = !on; });
+  const follow = hash => { const tab = tabs.find(t => "#" + t.getAttribute("aria-controls") === hash); if (tab) { open(tab); box.scrollIntoView(); } return !!tab; };
+  box.classList.add("tabbed"); open(tabs[0]);
+  tabs.forEach((t, i) => { t.onclick = () => open(t); t.onkeydown = e => { const step = {ArrowRight:1, ArrowLeft:-1}[e.key]; if (step) { const next = tabs[(i + step + tabs.length) % tabs.length]; open(next); next.focus(); } }; });
+  document.addEventListener("click", e => { const a = e.target.closest('a[href^="#"]'); if (a && follow(a.hash)) { e.preventDefault(); history.pushState(null, "", a.hash); } });
+  addEventListener("popstate", () => follow(location.hash)); follow(location.hash);
+}
 document.getElementById("see").onclick = e => { e.target.hidden = true; document.getElementById("told").hidden = false; document.querySelector("[data-back]").focus({preventScroll:true}); };
 document.querySelectorAll("[data-back]").forEach((b, i, all) => { b.onclick = () => { all.forEach(x => x.setAttribute("aria-pressed", x === b)); const m = document.getElementById("back"); m.hidden = false; m.textContent = `En CACHO, esta tarjeta te volvería a aparecer ${b.dataset.back}.`; }; });
 // The example above: one invented product, worked out on this page. Nothing is stored or sent.
