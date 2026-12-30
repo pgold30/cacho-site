@@ -109,6 +109,11 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 .notes{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:32px}.notes p{color:var(--body);margin:0}
 .weeks{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:0 0 22px;padding:0;list-style:none}.weeks li{border:1px solid var(--line);border-radius:18px;padding:26px}.weeks b{font-size:14.5px;font-weight:600;color:var(--muted)}.band .weeks h3{font-size:24px;margin:6px 0 10px}.weeks p{color:var(--body);margin:0}
 .soft .pair p{color:var(--body);font-size:17px}
+.play{align-items:start}.play .hint{margin:0 0 6px}.picks{display:grid;gap:10px}.picks button{font:400 15px/1.45 Inter,sans-serif;text-align:left;color:var(--ink);background:#fff;border:1px solid #cbd5e1;border-radius:12px;padding:14px 16px;cursor:pointer}.picks button:hover{border-color:#94a3b8}.picks button[aria-pressed=true]{border-color:var(--blue);background:var(--blue-soft)}.picks b,.picks span{display:block}.picks span{color:var(--body);font-size:14.5px}
+.star .play .won{font-size:clamp(22px,2.4vw,29px);margin-bottom:8px}#why{min-height:3.2em}
+.sim{display:grid;grid-template-columns:repeat(8,1fr);gap:12px;height:236px;position:relative}.sim::before{content:"";position:absolute;left:0;right:0;top:150px;border-top:1px solid #cbd5e1}.sim div{position:relative}.sim i{position:absolute;left:50%;transform:translateX(-50%);width:100%;max-width:38px;bottom:86px;height:calc(var(--v)*35px);background:var(--blue);border-radius:4px 4px 0 0;transition:height .35s}.sim b{position:absolute;left:0;right:0;text-align:center;bottom:calc(90px + var(--v)*35px);font:600 13px/1.3 Inter,sans-serif}.sim .low i{background:#e0a030}
+.sim .neg i{bottom:auto;top:150px;background:var(--loss);border-radius:0 0 4px 4px}.sim .neg b{bottom:auto;top:calc(154px + var(--v)*35px);color:var(--loss)}
+.votes{margin:0 0 18px}.votes p{display:grid;grid-template-columns:1fr auto;gap:4px 12px;margin:0 0 12px}.votes i{grid-column:1/-1;height:10px;border-radius:5px;background:linear-gradient(var(--blue),var(--blue)) left/calc(var(--v)*1%) 100% no-repeat #e2e8f0}
 @media(max-width:760px){
  .menu{display:block}.top nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--lift);padding:8px 18px 16px;flex-direction:column;gap:0}.top nav.open{display:flex}.top nav a{font-size:17px;padding:13px 0;border-top:1px solid var(--line)}.top nav a:first-child{border:0}
 }
@@ -121,7 +126,7 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 @media(max-width:560px){
  .wrap{padding:0 18px}.top .wrap{height:76px}.brand img{height:48px}.brand{font-size:24px}.lead{font-size:18px}
  .box,.star .box{padding:18px}.star .big b{font-size:24px}.chapter p{font-size:17.5px}.band{padding:40px 0}html{scroll-padding-top:76px}.show,.show.flip{gap:24px}.text p{font-size:16px}.weeks li,.solo,.three article{padding:20px}.tabs button{font-size:15px;padding:11px 14px}.jump a{padding:9px 13px}.acts .btn{flex:1;text-align:center;white-space:nowrap;padding:14px 12px}.tiles{gap:8px}.tiles div{padding:10px}.tiles dt{font-size:12px;line-height:1.35;min-height:2.7em}.tiles dd{font-size:16.5px;white-space:nowrap}
- .cols,.names{gap:5px}.cols div{font-size:10.5px;letter-spacing:-.03em}.big b{font-size:24px}.versus{font-size:13.5px}.versus th,.versus td{padding-left:6px}.box .won{font-size:21px}.talk li{margin-right:20px}.talk li.me{margin-left:20px}
+ .cols,.names,.sim{gap:5px}.sim b{font-size:11px;letter-spacing:-.03em}.cols div{font-size:10.5px;letter-spacing:-.03em}.big b{font-size:24px}.versus{font-size:13.5px}.versus th,.versus td{padding-left:6px}.box .won{font-size:21px}.talk li{margin-right:20px}.talk li.me{margin-left:20px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -135,7 +140,7 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <main>
 <section class="hero"><div class="wrap">
 <div><h1>Antes de decidir en tu empresa, preguntale a CACHO.</h1>
-<p class="lead">Te muestra cómo viene tu caja, te deja probar una decisión antes de tomarla y te contesta con los cursos de MATERIABIZ y tus números.</p>
+<p class="lead">Te muestra cómo viene tu caja, te deja ensayar una crisis y probar una decisión antes de tomarla, y te contesta con los cursos de MATERIABIZ y tus números.</p>
 <div class="acts"><a class="btn primary" href="#decidi">Tengo una empresa</a><a class="btn" href="#ensena">Doy un curso</a></div></div>
 <div class="box"><header>Una panadería inventada <span class="chip">Ejemplo</span></header>
 <dl class="tiles"><div><dt>Plata en caja</dt><dd>$2,5 M</dd></div><div><dt>Semana más justa</dt><dd>$400 mil</dd></div><div><dt>Le queda por mes</dt><dd>$3,9 M</dd></div></dl>
@@ -146,9 +151,21 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <p class="note"><b>Para mirar hoy:</b> si cobra 10% menos, se queda sin plata en la semana 3, la del aguinaldo.</p></div>
 </div></section>
 
-<section class="chapter" id="decidi"><div class="wrap"><h2>Decidí</h2><div><p>Para quien tiene una empresa. Probá el cambio en los números antes de hacerlo, y después mirá si funcionó.</p><div class="jump"><a href="#probar">Probar una decisión</a><a href="#funciono">¿Funcionó?</a><a href="#consultar">Preguntar</a><a href="#precios">Precios nuevos</a><a href="#ventas">Tus ventas</a><a href="#whatsapp">WhatsApp</a></div></div></div></section>
+<section class="chapter" id="decidi"><div class="wrap"><h2>Decidí</h2><div><p>Para quien tiene una empresa. Probá el cambio en los números antes de hacerlo, y después mirá si funcionó.</p><div class="jump"><a href="#simulacro">Simulacro</a><a href="#probar">Probar una decisión</a><a href="#funciono">¿Funcionó?</a><a href="#consultar">Preguntar</a><a href="#precios">Precios nuevos</a><a href="#ventas">Tus ventas</a><a href="#whatsapp">WhatsApp</a></div></div></div></section>
 
-<section class="band" id="probar"><div class="wrap show">
+<section class="band star" id="simulacro"><div class="wrap">
+<h3>Ensayá una crisis con los números de tu empresa</h3>
+<div class="box"><header>Suben los costos en una panadería <span class="chip">Ejemplo inventado</span></header>
+<div class="halves play"><div><p class="hint">Semana 1. ¿Qué harías?</p><p class="q">Tu proveedor te sube 10%</p>
+<div class="picks" id="picks"><button type="button" aria-pressed="false"><b>Subir mis precios 8%</b><span>Supone que vendés 4% menos.</span></button><button type="button" aria-pressed="false"><b>Aguantar sin tocar los precios</b><span>Seguís vendiendo lo mismo.</span></button><button type="button" aria-pressed="false"><b>Cambiar de proveedor</b><span>Te sube sólo 4%, pero el cambio te cuesta $620.000 una vez.</span></button></div></div>
+<div><div aria-live="polite"><p class="won" id="fate">Hoy llega a la semana 8 con plata</p><p id="why">Su semana más justa es la 3: le quedan $400.000. Elegí una opción y mirá qué cambia.</p></div>
+<div class="sim" id="sim" role="img" aria-label="Caja al final de cada semana, en millones de pesos: 3; 3,5; 0,4; 0,9; 2,3; 1,3; 1,8 y 2,3."><div style="--v:3"><b>3</b><i></i></div><div style="--v:3.5"><b>3,5</b><i></i></div><div style="--v:.4" class="low"><b>0,4</b><i></i></div><div style="--v:.9"><b>0,9</b><i></i></div><div style="--v:2.3"><b>2,3</b><i></i></div><div style="--v:1.3"><b>1,3</b><i></i></div><div style="--v:1.8"><b>1,8</b><i></i></div><div style="--v:2.3"><b>2,3</b><i></i></div></div>
+<div class="names" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span></div>
+<p class="hint">Caja al final de cada semana, en millones de pesos. Es una cuenta, no un pronóstico.</p></div></div></div>
+<div class="notes"><p>En CACHO son cuatro decisiones en ocho semanas. Podés elegir entre tres crisis: suben los costos, te pagan tarde o caen las ventas.</p><p>Jugás con tu caja, tus precios y tus costos, y no los cambia. Si todavía no tenés empresa, jugás con una inventada.</p><p>Al final ves qué decisión te ayudó más, cuál te costó más y qué conviene preparar desde ahora.</p></div>
+</div></section>
+
+<section class="band soft" id="probar"><div class="wrap show">
 <div class="text"><h3>¿Subo el precio o hago una promo? Movelo y mirá</h3>
 <p>Cambiás el precio, la cantidad, el costo o un gasto nuevo. CACHO te dice cuánto ganarías, cuánto tenés que vender para no perder y qué pasa con tu caja.</p>
 <p>Si te convence, lo sumás a tu plan.</p>
@@ -162,7 +179,7 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <p style="margin-top:14px;color:var(--muted);font-size:14px">Costo de cada docena: $7.440. Cuánto cambian las ventas lo ponés vos; es una cuenta, no un pronóstico.</p></div>
 </div></section>
 
-<section class="band soft" id="funciono"><div class="wrap show flip">
+<section class="band" id="funciono"><div class="wrap show flip">
 <div class="text"><h3>Y después, mirá si funcionó</h3>
 <p>El día que elegiste, CACHO te pregunta cuánto vendiste. Pone lado a lado lo que tenías antes, lo que calculaste y lo que pasó.</p>
 <p>Con dos decisiones comparadas, también te dice si solés esperar más ventas de las que hacés. Así la próxima cuenta te sale mejor.</p></div>
@@ -175,9 +192,10 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <p class="hint">Las ventas también cambian por la época o los feriados. Tomalo como una pista.</p></div>
 </div></section>
 
-<section class="band" id="consultar"><div class="wrap show">
+<section class="band soft" id="consultar"><div class="wrap show">
 <div class="text"><h3>Preguntá, y mirá de dónde sale la respuesta</h3>
 <p>CACHO busca en el material de tu curso, mira los números que cargaste y te muestra la parte que usó. Si le falta un dato, te lo pide.</p>
+<p>Si tu pregunta tiene un monto, te hace la cuenta. «¿Me da para contratar a alguien por $1.500.000 al mes?»: te dice cuánto te queda y en qué semana te faltaría plata.</p>
 <p>Antes de bajar precios o endeudarte, te avisa qué mirar primero.</p></div>
 <div class="box"><header>¿Me conviene sacar un préstamo para pagar el aguinaldo? <span class="chip">Ejemplo</span></header>
 <p>Todavía no. Según tus números, pagás el aguinaldo en la semana 3 y te quedan $400.000. Llegás, pero justo.</p>
@@ -186,7 +204,7 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <blockquote><b>1. Del curso: Caja y capital de trabajo</b><br>«El ciclo […] suma los días de inventario y los días de cobro y resta los días de pago a proveedores.»</blockquote></div>
 </div></section>
 
-<section class="band soft" id="mas"><div class="wrap"><div class="tabs" role="tablist" aria-label="Más para decidir"><button type="button" role="tab" id="t-precios" aria-controls="precios">Te subieron los costos</button><button type="button" role="tab" id="t-ventas" aria-controls="ventas">Mirar tus ventas</button><button type="button" role="tab" id="t-whatsapp" aria-controls="whatsapp">Por WhatsApp</button></div>
+<section class="band" id="mas"><div class="wrap"><div class="tabs" role="tablist" aria-label="Más para decidir"><button type="button" role="tab" id="t-precios" aria-controls="precios">Te subieron los costos</button><button type="button" role="tab" id="t-ventas" aria-controls="ventas">Mirar tus ventas</button><button type="button" role="tab" id="t-whatsapp" aria-controls="whatsapp">Por WhatsApp</button></div>
 <div class="show flip pane" id="precios" role="tabpanel" aria-labelledby="t-precios">
 <div class="text"><h3>¿Te subieron los costos? Armá la lista nueva</h3>
 <p>Ponés cuánto aumentó tu proveedor. CACHO te da un precio para cada producto y te dice cuánto perdés por mes si no cambiás nada.</p>
@@ -224,7 +242,7 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <li><b>CACHO</b>Te deja $516.000 más por mes que antes. Salió casi como lo habías calculado.</li></ul></div>
 </div></div></section>
 
-<section class="band"><div class="wrap"><h3>También te sirve para</h3><div class="three two">
+<section class="band soft"><div class="wrap"><h3>También te sirve para</h3><div class="three two">
 <article><h4>Llevarle un informe al contador</h4><p>Una página con tu caja, tus productos, tus ventas y lo que decidiste. La imprimís o la guardás en PDF. No la escribe la IA.</p></article>
 <article><h4>Saber por dónde empezar</h4><p>Quince preguntas sobre clientes, números, caja, operación, y datos e IA. Te da un puntaje por área y tres cosas para ordenar primero.</p></article>
 </div></div></section>
@@ -250,7 +268,7 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <ol class="path"><li>Entrevista</li><li>Relevamiento</li><li>Diagnóstico</li><li>Aplicación</li><li>Validación</li><li>Entregable</li><li>Seguimiento</li></ol>
 <article class="solo" id="charla"><h4>También podés practicar una charla difícil</h4><p>Diego vende más que nunca y no llega a pagar los sueldos. Entrevistalo, escribiendo o hablando, y al final mirá qué te faltó preguntar.</p></article></div></section>
 
-<section class="chapter" id="ensena"><div class="wrap"><h2>Enseñá</h2><div><p>Para la escuela y sus profesores. Vos decidís qué se publica, y ves qué cambió en las empresas.</p><div class="jump"><a href="#resultados">Resultados del curso</a><a href="#docentes">Actividades</a><a href="#piloto">Un piloto</a></div></div></div></section>
+<section class="chapter" id="ensena"><div class="wrap"><h2>Enseñá</h2><div><p>Para la escuela y sus profesores. Vos decidís qué se publica, y ves qué cambió en las empresas.</p><div class="jump"><a href="#resultados">Resultados del curso</a><a href="#clase">Simulacro en clase</a><a href="#docentes">Actividades</a><a href="#piloto">Un piloto</a></div></div></div></section>
 
 <section class="band star" id="resultados"><div class="wrap">
 <h3>¿Tu curso le sirvió a la empresa? Ahora lo podés ver</h3>
@@ -264,15 +282,26 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <div class="notes"><p>Un empresario abre una clase, prueba una decisión con sus números y la lleva a la práctica. Después carga cuánto vendió.</p><p>La escuela ve el total: cuántas empresas aplicaron una clase, cuántas ganan más y cuántas ganan menos. También sale un informe para compartir.</p><p>Cada dueño elige si su resultado cuenta. No se ve de quién es, y con menos de cinco empresas no se muestra plata.</p></div>
 </div></section>
 
-<section class="band soft" id="docentes"><div class="wrap show flip">
+<section class="band soft"><div class="wrap"><div class="show pane" id="clase">
+<div class="text"><h3>Una misma crisis para toda la clase</h3>
+<p>Lanzás un simulacro y cada uno lo juega con su empresa. Vos ves cuántos eligieron cada opción y cuántos se quedaron sin plata.</p>
+<p>CACHO te marca qué decisión dividió más al grupo, para arrancar la charla por ahí.</p>
+<p>No ves quién eligió qué ni los números de nadie. Los resultados aparecen cuando jugaron cinco.</p></div>
+<div class="box"><header>Simulacro en clase <span class="chip">Ejemplo inventado</span></header>
+<p class="won">7 de 12 se quedaron sin plata</p>
+<p class="hint">Tu proveedor te sube 10%</p>
+<div class="votes"><p><span>Subir mis precios 8%</span><b>6</b><i style="--v:50"></i></p><p><span>Aguantar sin tocar los precios</span><b>4</b><i style="--v:33.3"></i></p><p><span>Cambiar de proveedor</span><b>2</b><i style="--v:16.7"></i></p></div>
+<p><b>Para conversar:</b> ¿qué hago con mis precios si me suben los costos?</p></div></div>
+<div class="show flip pane" id="docentes">
 <div class="text"><h3>Si das el curso, la última palabra es tuya</h3>
 <p>CACHO arma el borrador de un cuestionario o de un caso, con la frase del texto que respalda cada respuesta. Lo corregís como quieras. Tus alumnos lo ven recién cuando lo publicás.</p>
-<p>También ves qué preguntaron y el material no contestó, y en qué tema le cuesta más a cada uno. A quien practicó lo suficiente le podés emitir una constancia.</p></div>
+<p>También ves qué preguntaron y el material no contestó, y en qué tema le cuesta más a cada uno. A quien practicó lo suficiente le podés emitir una constancia.</p>
+<p>Si CACHO contestó mal, lo corregís una vez. Cuando otro alumno pregunte lo mismo, contesta con tu versión.</p></div>
 <div class="box"><header>¿Avanzo, ajusto o descarto? <span class="chip amber">Borrador</span></header>
 <p><b>Las entrevistas confirman el problema, pero nadie acepta el precio. ¿Qué corresponde?</b></p>
 <ul class="opts"><li>Descartar el negocio</li><li class="ok">Ajustar y volver a probar</li><li>Avanzar, porque el problema existe</li></ul>
 <blockquote><b>Cómo decidir</b><br>«Ajustar corresponde cuando el problema es real pero falla el segmento, el precio o el canal.»</blockquote></div>
-</div></section>
+</div></div></section>
 
 <section class="band" id="piloto"><div class="wrap"><h2>Cómo sería un piloto</h2>
 <p class="lead">Un curso, diez empresas y ocho semanas. Al final, la escuela tiene un informe con lo que pasó, haya salido bien o mal.</p>
@@ -286,10 +315,10 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 <p>Para armar la respuesta, tu pregunta y las partes del material que hacen falta van a Anthropic, la empresa de la IA. Si preguntás por tu empresa, también van sus números, el resumen de ventas y su plan.</p></div></div></section>
 
 <section class="band" id="preguntas"><div class="wrap ask"><h2>Preguntas que nos harías</h2><div class="faq">
-<details open><summary>¿En qué cambia de usar un chat de IA cualquiera?</summary><p>CACHO busca primero en el material de tu curso y te muestra la parte que usó, así la podés revisar. Conoce los números que cargaste y se acuerda de lo que ya probaste. Y el profesor decide qué material entra y qué actividades se publican.</p></details>
+<details open><summary>¿En qué cambia de usar un chat de IA cualquiera?</summary><p>CACHO busca primero en el material de tu curso y te muestra la parte que usó, así la podés revisar. Conoce los números que cargaste y se acuerda de lo que ya probaste. Las cuentas las hace el sistema, no la IA. Y el profesor decide qué material entra y qué actividades se publican.</p></details>
 <details><summary>¿Se puede equivocar?</summary><p>Sí. Por eso la fuente queda al lado de la respuesta. Para una decisión importante, leela entera y consultalo con tu docente o con un profesional.</p></details>
 <details><summary>¿Reemplaza a mi contador o a un consultor?</summary><p>No. Te ayuda a llegar con las cuentas hechas y mejores preguntas.</p></details>
-<details><summary>¿Tengo que cargar todo a mano?</summary><p>Las ventas las podés subir en un Excel o CSV. Los costos, los pagos y lo que tenés en caja los cargás vos. Todavía no se conecta solo con tu sistema de facturación.</p></details>
+<details><summary>¿Tengo que cargar todo a mano?</summary><p>Para empezar alcanza con tres pasos cortos y números aproximados. Las ventas las podés subir en un Excel o CSV. Los costos, los pagos y lo que tenés en caja los cargás vos. Todavía no se conecta solo con tu sistema de facturación.</p></details>
 <details><summary>¿Funciona por WhatsApp?</summary><p>Todavía no. En el prototipo hay una simulación para ver cómo sería, y no manda mensajes.</p></details>
 <details><summary>¿El profesor ve los números de mi empresa?</summary><p>No. Si aceptás que tu resultado cuente, se suma al total del curso, sin tu nombre ni el de tu empresa. Lo podés sacar cuando quieras.</p></details>
 <details><summary>¿Qué pasa si el material no dice nada del tema?</summary><p>Te avisa que no tiene con qué contestar. Esa pregunta le queda al profesor, sin tu nombre, para que sepa qué falta en el curso.</p></details>
@@ -316,6 +345,19 @@ blockquote{margin:16px 0 0;padding:14px 16px;background:var(--blue-soft);border-
 }
 document.getElementById("see").onclick = e => { e.target.hidden = true; document.getElementById("told").hidden = false; document.querySelector("[data-back]").focus({preventScroll:true}); };
 document.querySelectorAll("[data-back]").forEach((b, i, all) => { b.onclick = () => { all.forEach(x => x.setAttribute("aria-pressed", x === b)); const m = document.getElementById("back"); m.hidden = false; m.textContent = `En CACHO, esta tarjeta te volvería a aparecer ${b.dataset.back}.`; }; });
+// First decision of the app's own "Suben los costos", for the invented bakery. The figures come from the app's sums.
+{ const FATE = [
+    [[3, 3.5, .3, .8, 2.2, 1.2, 1.6, 2.1], "Llega, pero justo", "En la semana 3, la del aguinaldo, le quedan $332.000. Todavía faltan tres decisiones."],
+    [[2.5, 2.5, -1.1, -1.2, -.3, -1.8, -1.8, -1.8], "Se queda sin plata en la semana 3", "Vende lo mismo, pero cada venta le deja menos. No le alcanza para el aguinaldo."],
+    [[2.2, 2.5, -.8, -.5, .7, -.6, -.3, 0], "Se queda sin plata en la semana 3", "A la larga ahorra, pero paga el cambio justo antes del aguinaldo."]];
+  const picks = [...document.querySelectorAll("#picks button")], sim = document.getElementById("sim"), say = n => n.toLocaleString("es-AR");
+  picks.forEach((b, i) => { b.onclick = () => {
+    const [weeks, fate, why] = FATE[i], low = Math.min(...weeks), line = document.getElementById("fate");
+    picks.forEach(x => x.setAttribute("aria-pressed", x === b)); line.textContent = fate; line.className = "won" + (low < 0 ? " bad" : " good"); document.getElementById("why").textContent = why;
+    weeks.forEach((v, n) => { const c = sim.children[n]; c.style.setProperty("--v", Math.abs(v)); c.className = v < 0 ? "neg" : v === low ? "low" : ""; c.firstChild.textContent = say(v); });
+    sim.setAttribute("aria-label", `Caja al final de cada semana, en millones de pesos: ${weeks.map(say).join("; ")}.`);
+  }; });
+}
 // The example above: one invented product, worked out on this page. Nothing is stored or sent.
 const $ = id => document.getElementById(id), num = n => Math.round(n).toLocaleString("es-AR"), sign = n => (n > 0 ? "+" : "") + n + "%";
 const PRICE = 12000, COST = 7440, UNITS = 1500, TODAY = (PRICE - COST) * UNITS;
